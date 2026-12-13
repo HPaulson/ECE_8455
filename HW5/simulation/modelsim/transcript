@@ -1,0 +1,19 @@
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter26b.vhd was successful.
+# Compile of HW5.vhd was successful.
+# Compile of ShiftReg.vhd was successful.
+# 4 compiles, 0 failed with no errors.
+do run.do
+# ** Error: No Design Loaded!
+# Error in macro ./run.do line 1
+# No Design Loaded!
+#     while executing
+# "restartCmd -f"
+#     ("eval" body line 1)
+#     invoked from within
+# "eval restartCmd $args"
+#     (procedure "restart" line 18)
+#     invoked from within
+# "restart -f"
+# Load canceled
+cd C:/Users/Hunter/Documents/HW7/simulation/modelsim

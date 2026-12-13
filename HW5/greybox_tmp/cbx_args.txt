@@ -1,0 +1,10 @@
+LPM_DIRECTION=RIGHT
+LPM_TYPE=LPM_SHIFTREG
+LPM_WIDTH=4
+DEVICE_FAMILY="Cyclone V"
+aclr
+clock
+data
+enable
+load
+q

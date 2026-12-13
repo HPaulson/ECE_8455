@@ -1,0 +1,99 @@
+# vsim -gui -l msim_transcript work.hw5 
+# Start time: 17:52:20 on Oct 06,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.hw5(logic)
+# Loading work.counter26b(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading lpm.lpm_components
+# Loading lpm.lpm_common_conversion(body)
+# Loading lpm.lpm_counter(lpm_syn)
+# Loading work.counter3b(syn)
+# Loading work.shiftreg(syn)
+# Loading lpm.lpm_shiftreg(lpm_syn)
+do run.do
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: Hunter  Hostname: WIN-SRQ86LGOVIK  ProcessID: 10360
+#           Attempting to use alternate WLF file "./wlftv03cgy".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftv03cgy
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /hw5
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter26b.vhd was successful.
+# Compile of HW5.vhd was successful.
+# Compile of ShiftReg.vhd was successful.
+# 4 compiles, 0 failed with no errors.
+do run.do
+# Loading work.hw5(logic)
+# Loading work.counter26b(syn)
+# Loading work.counter3b(syn)
+# Loading work.shiftreg(syn)
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /hw5
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter26b.vhd was successful.
+# Compile of HW5.vhd was successful.
+# Compile of ShiftReg.vhd was successful.
+# 4 compiles, 0 failed with no errors.
+do run.do
+# Loading work.hw5(logic)
+# Loading work.counter26b(syn)
+# Loading work.counter3b(syn)
+# Loading work.shiftreg(syn)
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /hw5
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter26b.vhd was successful.
+# Compile of HW5.vhd was successful.
+# Compile of ShiftReg.vhd was successful.
+# 4 compiles, 0 failed with no errors.
+# Load canceled
+do run.do
+# Loading work.hw5(logic)
+# Loading work.counter26b(syn)
+# Loading work.counter3b(syn)
+# Loading work.shiftreg(syn)
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /hw5
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /hw5
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /hw5
+add wave -position end  sim:/hw5/next_signal
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter26b.vhd was successful.
+# Compile of HW5.vhd was successful.
+# Compile of ShiftReg.vhd was successful.
+# 4 compiles, 0 failed with no errors.
+add wave -position end  sim:/hw5/LEDR
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW5/simulation/modelsim/wave.do
+do run.do
+# Loading work.hw5(logic)
+# Loading work.counter26b(syn)
+# Loading work.counter3b(syn)
+# Loading work.shiftreg(syn)
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /hw5
+# End time: 10:37:32 on Oct 07,2026, Elapsed time: 16:45:12
+# Errors: 1, Warnings: 9

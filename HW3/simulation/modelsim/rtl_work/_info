@@ -1,0 +1,192 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Hunter/Documents/HW3/simulation/modelsim
+Ebinary_to_bcd
+Z1 w1788988212
+Z2 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z5 8C:/Users/Hunter/Documents/HW3/binary_to_bcd.vhd
+Z6 FC:/Users/Hunter/Documents/HW3/binary_to_bcd.vhd
+l0
+L5
+VHTO5o^^:3RUY1]h^3U]Qj0
+!s100 ;cV0ZXIK:GC]lbFJNKRiU2
+Z7 OV;C;10.5b;63
+31
+Z8 !s110 1789152758
+!i10b 1
+Z9 !s108 1789152758.000000
+Z10 !s90 -reportprogress|300|-93|-work|work|C:/Users/Hunter/Documents/HW3/binary_to_bcd.vhd|
+Z11 !s107 C:/Users/Hunter/Documents/HW3/binary_to_bcd.vhd|
+!i113 1
+Z12 o-93 -work work
+Z13 tExplicit 1 CvgOpt 0
+Artl
+R2
+R3
+R4
+DEx4 work 13 binary_to_bcd 0 22 HTO5o^^:3RUY1]h^3U]Qj0
+l15
+L14
+V<2XzF:kC<bD4IzAR2R>[h3
+!s100 DR>4`P]PbXHi`[3h_i1^?1
+R7
+31
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Ecounter
+Z14 w1789152400
+R3
+R4
+R0
+Z15 8C:/Users/Hunter/Documents/HW3/Counter.vhd
+Z16 FC:/Users/Hunter/Documents/HW3/Counter.vhd
+l0
+L42
+VO2QJoMQk7MiPeVF`Ozj0?3
+!s100 hDQ8jA^H^za<@DJm487T73
+R7
+31
+R8
+!i10b 1
+R9
+Z17 !s90 -reportprogress|300|-93|-work|work|C:/Users/Hunter/Documents/HW3/Counter.vhd|
+Z18 !s107 C:/Users/Hunter/Documents/HW3/Counter.vhd|
+!i113 1
+R12
+R13
+Asyn
+R3
+R4
+DEx4 work 7 counter 0 22 O2QJoMQk7MiPeVF`Ozj0?3
+l72
+L52
+VW[gS0@JQRPJ<Z9^JBQ=Fn2
+!s100 L9jH?k=HeN@aV[Z8R=P0[1
+R7
+31
+R8
+!i10b 1
+R9
+R17
+R18
+!i113 1
+R12
+R13
+vMain
+!s110 1789153103
+!i10b 1
+!s100 VM2za?F=;2f^^KKPK@`943
+I5M5i>W=jHU2XE`F;MldHn1
+VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1789152630
+8C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+FC:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+L0 31
+OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1789153103.000000
+!s107 C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo|
+!s90 -reportprogress|300|-work|work|C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo|
+!i113 1
+Z19 o-work work
+tCvgOpt 0
+n@main
+Emain
+Z20 w1789154019
+R3
+R4
+R0
+Z21 8C:/Users/Hunter/Documents/HW3/Main.vhd
+Z22 FC:/Users/Hunter/Documents/HW3/Main.vhd
+l0
+L9
+VJ>H=blC_eGD;lSoA@=n6c1
+!s100 >6>3E=_jO^UWAQ>X<kG242
+R7
+32
+Z23 !s110 1789154159
+!i10b 1
+Z24 !s108 1789154159.000000
+Z25 !s90 -reportprogress|300|-work|work|C:/Users/Hunter/Documents/HW3/Main.vhd|
+Z26 !s107 C:/Users/Hunter/Documents/HW3/Main.vhd|
+!i113 1
+R19
+R13
+Abehavior
+R3
+R4
+Z27 DEx4 work 4 main 0 22 J>H=blC_eGD;lSoA@=n6c1
+l47
+L17
+VEP:<O=0cjKO]5NGQYcIdZ3
+!s100 0FYW0eJ6@G[<GJFgL2C513
+R7
+32
+R23
+!i10b 1
+R24
+R25
+R26
+!i113 1
+R19
+R13
+Eseven_led
+Z28 w1788994298
+R2
+R3
+R4
+R0
+Z29 8C:/Users/Hunter/Documents/HW3/seven_led.vhd
+Z30 FC:/Users/Hunter/Documents/HW3/seven_led.vhd
+l0
+L9
+VHSTNY>]jdidlTW=QUc4in3
+!s100 Y@G<Z[`j1lND6dF^fPEo11
+R7
+31
+R8
+!i10b 1
+R9
+Z31 !s90 -reportprogress|300|-93|-work|work|C:/Users/Hunter/Documents/HW3/seven_led.vhd|
+Z32 !s107 C:/Users/Hunter/Documents/HW3/seven_led.vhd|
+!i113 1
+R12
+R13
+Abehavior
+R2
+R3
+R4
+DEx4 work 9 seven_led 0 22 HSTNY>]jdidlTW=QUc4in3
+l17
+L16
+VJaA09;KAdeXib:ija[O:D3
+!s100 9BzHT>QSQIgI:1OCgc2S81
+R7
+31
+R8
+!i10b 1
+R9
+R31
+R32
+!i113 1
+R12
+R13

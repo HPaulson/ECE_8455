@@ -1,0 +1,168 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Hunter/Documents/HW5/simulation/modelsim
+Ecounter26b
+Z1 w1789763811
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z4 8C:/Users/Hunter/Documents/HW5/Counter26b.vhd
+Z5 FC:/Users/Hunter/Documents/HW5/Counter26b.vhd
+l0
+L42
+V6z>4hnaUGjLLV7Y<9^L@f2
+!s100 :09<??ENG7VZoE@eGP53H0
+Z6 OV;C;10.5b;63
+31
+Z7 !s110 1791334242
+!i10b 1
+Z8 !s108 1791334242.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/Users/Hunter/Documents/HW5/Counter26b.vhd|
+Z10 !s107 C:/Users/Hunter/Documents/HW5/Counter26b.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Asyn
+R2
+R3
+DEx4 work 10 counter26b 0 22 6z>4hnaUGjLLV7Y<9^L@f2
+l72
+L52
+Vem25o7?P?lXG`<lNLk<RP1
+!s100 4>W=kba;nLEXZa]DMVIUP2
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Ecounter3b
+Z13 w1791088893
+R2
+R3
+R0
+Z14 8C:/Users/Hunter/Documents/HW5/Counter3b.vhd
+Z15 FC:/Users/Hunter/Documents/HW5/Counter3b.vhd
+l0
+L42
+V=@Jk`1>KNQQ[XNlQaYUX31
+!s100 Am]=37lhfaPAD_5YR4TE41
+R6
+31
+Z16 !s110 1791334243
+!i10b 1
+Z17 !s108 1791334243.000000
+Z18 !s90 -reportprogress|300|-93|-work|work|C:/Users/Hunter/Documents/HW5/Counter3b.vhd|
+Z19 !s107 C:/Users/Hunter/Documents/HW5/Counter3b.vhd|
+!i113 1
+R11
+R12
+Asyn
+R2
+R3
+DEx4 work 9 counter3b 0 22 =@Jk`1>KNQQ[XNlQaYUX31
+l78
+L55
+Vf7W2YWA@Io>250F8>ddQU0
+!s100 >E;0kkT;IoTSLI[XL4K>[2
+R6
+31
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12
+Ehw5
+Z20 w1791334150
+Z21 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+R2
+R3
+R0
+Z22 8C:/Users/Hunter/Documents/HW5/HW5.vhd
+Z23 FC:/Users/Hunter/Documents/HW5/HW5.vhd
+l0
+L10
+Vmz1?fKZ9chNQHX>RG1?0:0
+!s100 N>L0F@BF6CD[dB4z]g_=42
+R6
+31
+R7
+!i10b 1
+R8
+Z24 !s90 -reportprogress|300|-93|-work|work|C:/Users/Hunter/Documents/HW5/HW5.vhd|
+Z25 !s107 C:/Users/Hunter/Documents/HW5/HW5.vhd|
+!i113 1
+R11
+R12
+Alogic
+R21
+R2
+R3
+DEx4 work 3 hw5 0 22 mz1?fKZ9chNQHX>RG1?0:0
+l80
+L21
+Vl`;D^G_Kan1`aXANc?Go03
+!s100 ?:?`k:VAK]WoZ:gOEA@DK0
+R6
+31
+R7
+!i10b 1
+R8
+R24
+R25
+!i113 1
+R11
+R12
+Eshiftreg
+Z26 w1791134642
+R2
+R3
+R0
+Z27 8C:/Users/Hunter/Documents/HW5/ShiftReg.vhd
+Z28 FC:/Users/Hunter/Documents/HW5/ShiftReg.vhd
+l0
+L42
+V3B[Vz?D>L>JRRjDYRnOOP3
+!s100 i@2jB28:C0a`i7J<73KOE2
+R6
+31
+R7
+!i10b 1
+R8
+Z29 !s90 -reportprogress|300|-93|-work|work|C:/Users/Hunter/Documents/HW5/ShiftReg.vhd|
+Z30 !s107 C:/Users/Hunter/Documents/HW5/ShiftReg.vhd|
+!i113 1
+R11
+R12
+Asyn
+R2
+R3
+DEx4 work 8 shiftreg 0 22 3B[Vz?D>L>JRRjDYRnOOP3
+l77
+L55
+V2:]oi5PFjLgYE;GPLc`S=0
+!s100 oOVc5FN`JQI[zK3iLZlOf3
+R6
+31
+R7
+!i10b 1
+R8
+R29
+R30
+!i113 1
+R11
+R12

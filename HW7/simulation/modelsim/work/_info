@@ -1,0 +1,586 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Hunter/Documents/HW7/simulation/modelsim
+Earam
+Z1 w1666552320
+Z2 DPx9 altera_mf 20 altera_mf_components 0 22 gV:l9C^?PSb6]b5V?_jR@3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z5 8C:/Users/Hunter/Documents/HW7/aram.vhd
+Z6 FC:/Users/Hunter/Documents/HW7/aram.vhd
+l0
+L42
+VmMeZb5JZloaNFkZbSJI=V3
+!s100 f:<BL9mfS5HZ2K7@RGEEc0
+Z7 OV;C;10.5b;63
+32
+Z8 !s110 1791956398
+!i10b 1
+Z9 !s108 1791956398.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/aram.vhd|
+Z11 !s107 C:/Users/Hunter/Documents/HW7/aram.vhd|
+!i113 1
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Asyn
+R2
+R3
+R4
+DEx4 work 4 aram 0 22 mMeZb5JZloaNFkZbSJI=V3
+l59
+L55
+VC^_J[C;3c6^2m3WN:H_g40
+!s100 6;=JOi<R5ieab;@>jh`Ja0
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Eaudio
+Z14 w1666539164
+Z15 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+R3
+R4
+R0
+Z16 8C:/Users/Hunter/Documents/HW7/Audio.vhd
+Z17 FC:/Users/Hunter/Documents/HW7/Audio.vhd
+l0
+L7
+VLzQGF4>@V9lObHOG^EMlc0
+!s100 2j^Y0RIMIEgH[zBDK=9[I0
+R7
+32
+R8
+!i10b 1
+R9
+Z18 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/Audio.vhd|
+Z19 !s107 C:/Users/Hunter/Documents/HW7/Audio.vhd|
+!i113 1
+R12
+R13
+Awm8731
+Z20 DEx4 work 8 audiopll 0 22 QnA;g60?PWg`lEC]13Re90
+Z21 DEx4 work 3 i2c 0 22 ORg7Lk3i2QRRcXa8WLkkW2
+R15
+R3
+R4
+Z22 DEx4 work 5 audio 0 22 LzQGF4>@V9lObHOG^EMlc0
+l42
+L28
+VG1>ef=kQJ8CXgKMUihBS23
+!s100 2Zd;`D`kRfj6bfj6lNk4V3
+R7
+32
+R8
+!i10b 1
+R9
+R18
+R19
+!i113 1
+R12
+R13
+Eaudio_gen
+Z23 w1791956384
+R15
+R3
+R4
+R0
+Z24 8C:/Users/Hunter/Documents/HW7/Audio_Gen.vhd
+Z25 FC:/Users/Hunter/Documents/HW7/Audio_Gen.vhd
+l0
+L5
+V3LeK2G52>DSG_TZ6ABB6F0
+!s100 HmckjT2H>8FT4eH=BZKJK1
+R7
+32
+R8
+!i10b 1
+R9
+Z26 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/Audio_Gen.vhd|
+Z27 !s107 C:/Users/Hunter/Documents/HW7/Audio_Gen.vhd|
+!i113 1
+R12
+R13
+Ade1_soc
+R22
+Z28 DEx4 work 10 random_lcg 0 22 V2dPo2i<]U1X`MSYR[A8M0
+Z29 DEx4 work 11 random_lfsr 0 22 HGV8^<<DRF7hSlb?Nj6fB0
+Z30 DEx4 work 9 wavetable 0 22 S7g`FaTPF[l^a^WJnJcW@1
+R15
+R3
+R4
+DEx4 work 9 audio_gen 0 22 3LeK2G52>DSG_TZ6ABB6F0
+l29
+L21
+VPIImfVdLG>IZXE0e7lO?=0
+!s100 kRb@7a8J:R7lfR[^1X`680
+R7
+32
+R8
+!i10b 1
+R9
+R26
+R27
+!i113 1
+R12
+R13
+Eaudiopll
+R1
+R15
+R3
+R4
+R0
+Z31 8C:/Users/Hunter/Documents/HW7/AudioPLL.vhd
+Z32 FC:/Users/Hunter/Documents/HW7/AudioPLL.vhd
+l0
+L11
+VQnA;g60?PWg`lEC]13Re90
+!s100 8cbVDK?KLkS90EA2cGY5C1
+R7
+32
+R8
+!i10b 1
+R9
+Z33 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/AudioPLL.vhd|
+Z34 !s107 C:/Users/Hunter/Documents/HW7/AudioPLL.vhd|
+!i113 1
+R12
+R13
+Artl
+R15
+R3
+R4
+R20
+l29
+L19
+VaUmMVmkVk`:?DU9Yn5W]i1
+!s100 bg8jFa]6Q40`CJQ3@1d4z1
+R7
+32
+R8
+!i10b 1
+R9
+R33
+R34
+!i113 1
+R12
+R13
+Eblockmemory
+Z35 w1791503025
+R2
+R3
+R4
+R0
+Z36 8C:/Users/Hunter/Documents/HW7/BlockMemory.vhd
+Z37 FC:/Users/Hunter/Documents/HW7/BlockMemory.vhd
+l0
+L42
+V1GQNCdaA9GYMMFB2Uc[h72
+!s100 4]TEdJVO4RM]XR_KkhGWd0
+R7
+32
+R8
+!i10b 1
+R9
+Z38 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/BlockMemory.vhd|
+Z39 !s107 C:/Users/Hunter/Documents/HW7/BlockMemory.vhd|
+!i113 1
+R12
+R13
+Asyn
+R2
+R3
+R4
+Z40 DEx4 work 11 blockmemory 0 22 1GQNCdaA9GYMMFB2Uc[h72
+l59
+L55
+VdDJ^2N?z]bHEg2ka5C3RF1
+!s100 z13b6WP`09;9aODPV2@7g0
+R7
+32
+R8
+!i10b 1
+R9
+R38
+R39
+!i113 1
+R12
+R13
+Ecircular_fifo
+Z41 w1791955164
+R15
+R3
+R4
+R0
+Z42 8C:/Users/Hunter/Documents/HW7/circular_FIFO.vhd
+Z43 FC:/Users/Hunter/Documents/HW7/circular_FIFO.vhd
+l0
+L5
+VA`Eia7[@;kYzYWLm8zPz60
+!s100 DF?RVEZU@X4`^0oY9a:KP3
+R7
+32
+R8
+!i10b 1
+R9
+Z44 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/circular_FIFO.vhd|
+Z45 !s107 C:/Users/Hunter/Documents/HW7/circular_FIFO.vhd|
+!i113 1
+R12
+R13
+Alogic
+R2
+R40
+R15
+R3
+R4
+Z46 DEx4 work 13 circular_fifo 0 22 A`Eia7[@;kYzYWLm8zPz60
+l22
+L15
+VzMR[kmZgOAJN6XNbChF_]3
+!s100 dTF87PJEmgUAJ?U^0bUS`3
+R7
+32
+R8
+!i10b 1
+R9
+R44
+R45
+!i113 1
+R12
+R13
+Ecounter17b
+Z47 w1791505249
+R3
+R4
+R0
+Z48 8C:/Users/Hunter/Documents/HW7/Counter17b.vhd
+Z49 FC:/Users/Hunter/Documents/HW7/Counter17b.vhd
+l0
+L42
+VnX;KBSHfZfcQS72nFOjBN2
+!s100 ^n<JU1^:AceBRU4iJJEk?1
+R7
+32
+Z50 !s110 1791956399
+!i10b 1
+R9
+Z51 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/Counter17b.vhd|
+Z52 !s107 C:/Users/Hunter/Documents/HW7/Counter17b.vhd|
+!i113 1
+R12
+R13
+Asyn
+R3
+R4
+DEx4 work 10 counter17b 0 22 nX;KBSHfZfcQS72nFOjBN2
+l74
+L53
+V=2oi>@1X7JFblkeS^]kLJ2
+!s100 cB8:_IPhA57?a2o:hXQL>1
+R7
+32
+R50
+!i10b 1
+R9
+R51
+R52
+!i113 1
+R12
+R13
+Ecounter3b
+Z53 w1791501038
+R3
+R4
+R0
+Z54 8C:/Users/Hunter/Documents/HW7/Counter3b.vhd
+Z55 FC:/Users/Hunter/Documents/HW7/Counter3b.vhd
+l0
+L42
+VBD>CBEm<mDJQbajAV:lYl2
+!s100 HU0Oh1zCZ;5di`fJFn7lU3
+R7
+32
+R8
+!i10b 1
+R9
+Z56 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/Counter3b.vhd|
+Z57 !s107 C:/Users/Hunter/Documents/HW7/Counter3b.vhd|
+!i113 1
+R12
+R13
+Asyn
+R3
+R4
+DEx4 work 9 counter3b 0 22 BD>CBEm<mDJQbajAV:lYl2
+l72
+L52
+V06VY16;2c`J9JZDi_^M>D2
+!s100 cCaJ71jA<D>IkJ]ZDXL1B0
+R7
+32
+R8
+!i10b 1
+R9
+R56
+R57
+!i113 1
+R12
+R13
+Eecho_test
+Z58 w1791956251
+R15
+R3
+R4
+R0
+Z59 8C:/Users/Hunter/Documents/HW7/Echo_Test.vhd
+Z60 FC:/Users/Hunter/Documents/HW7/Echo_Test.vhd
+l0
+L11
+V`6^jPAZ8RiMU8Fi_3g4=?2
+!s100 _CXZ>MzPiRkz8I?kb4f[P1
+R7
+32
+R50
+!i10b 1
+Z61 !s108 1791956399.000000
+Z62 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/Echo_Test.vhd|
+Z63 !s107 C:/Users/Hunter/Documents/HW7/Echo_Test.vhd|
+!i113 1
+R12
+R13
+Ade1_soc
+R46
+R22
+R15
+R3
+R4
+DEx4 work 9 echo_test 0 22 `6^jPAZ8RiMU8Fi_3g4=?2
+l38
+L27
+VFDVViZWiCSd?zA_>ZnWNB0
+!s100 iM79nhkoz8N1M[aNYfjQ20
+R7
+32
+R50
+!i10b 1
+R61
+R62
+R63
+!i113 1
+R12
+R13
+Efifo
+Z64 w1791502525
+R3
+R4
+R0
+Z65 8C:/Users/Hunter/Documents/HW7/FIFO.vhd
+Z66 FC:/Users/Hunter/Documents/HW7/FIFO.vhd
+l0
+L42
+V10TlfB]T9PiQBjJQkEURR3
+!s100 ^B?fV>;mA89ZmW8aF?A;h0
+R7
+32
+R50
+!i10b 1
+R61
+Z67 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/FIFO.vhd|
+Z68 !s107 C:/Users/Hunter/Documents/HW7/FIFO.vhd|
+!i113 1
+R12
+R13
+Asyn
+R3
+R4
+DEx4 work 4 fifo 0 22 10TlfB]T9PiQBjJQkEURR3
+l88
+L56
+VdLJ^^?nEL_7m<6VZYe7mc1
+!s100 JzkmSQ=g:>AG`l7NY9;AY0
+R7
+32
+R50
+!i10b 1
+R61
+R67
+R68
+!i113 1
+R12
+R13
+Ei2c
+Z69 w1791955932
+R15
+R3
+R4
+R0
+Z70 8C:/Users/Hunter/Documents/HW7/i2c.vhd
+Z71 FC:/Users/Hunter/Documents/HW7/i2c.vhd
+l0
+L5
+VORg7Lk3i2QRRcXa8WLkkW2
+!s100 AFG9<f7Yl_<F5mb`>k[OL2
+R7
+32
+R50
+!i10b 1
+R61
+Z72 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/i2c.vhd|
+Z73 !s107 C:/Users/Hunter/Documents/HW7/i2c.vhd|
+!i113 1
+R12
+R13
+Ainitialization
+R15
+R3
+R4
+R21
+l46
+L20
+V1g;M1hh>@01?BW@8^oCdH2
+!s100 ANT7K:<PdWmk;Pkf4cTk]2
+R7
+32
+R50
+!i10b 1
+R61
+R72
+R73
+!i113 1
+R12
+R13
+Erandom_lcg
+R1
+R15
+R3
+R4
+R0
+Z74 8C:/Users/Hunter/Documents/HW7/random_LCG.vhd
+Z75 FC:/Users/Hunter/Documents/HW7/random_LCG.vhd
+l0
+L5
+VV2dPo2i<]U1X`MSYR[A8M0
+!s100 7QAC2SEBYLU<58<H]0ATS1
+R7
+32
+R50
+!i10b 1
+R61
+Z76 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/random_LCG.vhd|
+Z77 !s107 C:/Users/Hunter/Documents/HW7/random_LCG.vhd|
+!i113 1
+R12
+R13
+Alcg
+R15
+R3
+R4
+R28
+l17
+L14
+VN[5zaD59kIE8oRSo7O=M]3
+!s100 QamBT7YhNU7e4MfPHRK`:3
+R7
+32
+R50
+!i10b 1
+R61
+R76
+R77
+!i113 1
+R12
+R13
+Erandom_lfsr
+R1
+R3
+R4
+R0
+Z78 8C:/Users/Hunter/Documents/HW7/random_LFSR.vhd
+Z79 FC:/Users/Hunter/Documents/HW7/random_LFSR.vhd
+l0
+L4
+VHGV8^<<DRF7hSlb?Nj6fB0
+!s100 M_KCVMZhP=GW1V[>V2mbL1
+R7
+32
+R50
+!i10b 1
+R61
+Z80 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/random_LFSR.vhd|
+Z81 !s107 C:/Users/Hunter/Documents/HW7/random_LFSR.vhd|
+!i113 1
+R12
+R13
+Alfsr
+R3
+R4
+R29
+l14
+L13
+Vz`:4l;LmI>DM21?Uk@Yl81
+!s100 ]cdVV;Gb?XcjMZjzP476Y2
+R7
+32
+R50
+!i10b 1
+R61
+R80
+R81
+!i113 1
+R12
+R13
+Ewavetable
+R1
+R15
+R3
+R4
+R0
+Z82 8C:/Users/Hunter/Documents/HW7/Wavetable.vhd
+Z83 FC:/Users/Hunter/Documents/HW7/Wavetable.vhd
+l0
+L5
+VS7g`FaTPF[l^a^WJnJcW@1
+!s100 agzhZQgNJ?3>9`@A>mbzV2
+R7
+32
+R50
+!i10b 1
+R61
+Z84 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/Hunter/Documents/HW7/Wavetable.vhd|
+Z85 !s107 C:/Users/Hunter/Documents/HW7/Wavetable.vhd|
+!i113 1
+R12
+R13
+Amodulo_64
+R15
+R3
+R4
+R30
+l44
+L17
+Z86 V@Ym=]IfgzCPfn7I;]fU6e2
+Z87 !s100 <f6a3]]6@0E_B2mG3XOUa0
+R7
+32
+R50
+!i10b 1
+R61
+R84
+R85
+!i113 1
+R12
+R13

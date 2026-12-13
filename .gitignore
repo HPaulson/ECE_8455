@@ -5,27 +5,7 @@ Thumbs.db
 *.swp
 *.swo
 
-# Quartus build databases and generated output
-**/db/
-**/incremental_db/
-**/output_files/
-**/greybox_tmp/
-**/.qsys_edit/
-*.qws
-*_nativelink_simulation.rpt
-c5_pin_model_dump.txt
-
-# Simulator libraries, logs, and waveforms
-**/simulation/
-**/work/
-transcript
-vsim.wlf
-*.wlf
-
 # Temporary and backup files
 *.bak
 *.bak[0-9]*
 *.tmp
-
-# Original demo recording is too large for a regular GitHub repository
-Final-TrafficController/REPORTS/demo.MOV

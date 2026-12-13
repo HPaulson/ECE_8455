@@ -1,0 +1,605 @@
+# Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+# do HW3_run_msim_rtl_vhdl.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/18.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vcom -93 -work work {C:/Users/Hunter/Documents/HW3/Main.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:52:37 on Sep 11,2026
+# vcom -reportprogress 300 -93 -work work C:/Users/Hunter/Documents/HW3/Main.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Main
+# -- Compiling architecture Behavior of Main
+# End time: 11:52:38 on Sep 11,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {C:/Users/Hunter/Documents/HW3/seven_led.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:52:38 on Sep 11,2026
+# vcom -reportprogress 300 -93 -work work C:/Users/Hunter/Documents/HW3/seven_led.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity seven_led
+# -- Compiling architecture behavior of seven_led
+# End time: 11:52:38 on Sep 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {C:/Users/Hunter/Documents/HW3/binary_to_bcd.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:52:38 on Sep 11,2026
+# vcom -reportprogress 300 -93 -work work C:/Users/Hunter/Documents/HW3/binary_to_bcd.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity binary_to_bcd
+# -- Compiling architecture rtl of binary_to_bcd
+# End time: 11:52:38 on Sep 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {C:/Users/Hunter/Documents/HW3/Counter.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:52:38 on Sep 11,2026
+# vcom -reportprogress 300 -93 -work work C:/Users/Hunter/Documents/HW3/Counter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Counter
+# -- Compiling architecture SYN of counter
+# End time: 11:52:38 on Sep 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+pwd
+# C:/Users/Hunter/Documents/HW3/simulation/modelsim
+vsim -gui -l msim_transcript work.main
+# vsim -gui -l msim_transcript work.main 
+# Start time: 11:58:01 on Sep 11,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.main(behavior)
+# Loading work.counter(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading lpm.lpm_components
+# Loading lpm.lpm_common_conversion(body)
+# Loading lpm.lpm_counter(lpm_syn)
+# Loading ieee.numeric_std(body)
+# Loading work.binary_to_bcd(rtl)
+# Loading work.seven_led(behavior)
+run run.do
+# Invalid time value: run.do
+vlog -reportprogress 300 -work work C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:58:23 on Sep 11,2026
+# vlog -reportprogress 300 -work work C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo 
+# -- Compiling module Main
+# 
+# Top level modules:
+# 	Main
+# End time: 11:58:23 on Sep 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.Main
+# End time: 11:58:34 on Sep 11,2026, Elapsed time: 0:00:33
+# Errors: 1, Warnings: 0
+# vsim -gui -l msim_transcript work.Main 
+# Start time: 11:58:34 on Sep 11,2026
+# Loading work.Main
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(126): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(142): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(158): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(174): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(190): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(206): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(222): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(238): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(254): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(270): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(286): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(302): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(318): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(334): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(350): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(366): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(382): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(398): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(414): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(430): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(446): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(462): Instantiation of 'cyclonev_io_obuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(478): Instantiation of 'cyclonev_io_ibuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(489): Instantiation of 'cyclonev_clkena' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(503): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(528): Instantiation of 'cyclonev_io_ibuf' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(539): Instantiation of 'dffeas' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(558): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(583): Instantiation of 'dffeas' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(602): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(627): Instantiation of 'dffeas' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(646): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(671): Instantiation of 'dffeas' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(690): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(715): Instantiation of 'dffeas' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(734): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(759): Instantiation of 'dffeas' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(778): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(803): Instantiation of 'dffeas' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(822): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(846): Instantiation of 'dffeas' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(865): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(896): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(934): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(965): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(992): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1030): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1066): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1108): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1133): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1158): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1183): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1208): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1233): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1258): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1283): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1310): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1337): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1365): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1390): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1415): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1440): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1466): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1491): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1516): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# ** Error: (vsim-3033) C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo(1541): Instantiation of 'cyclonev_lcell_comb' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /Main File: C:/Users/Hunter/Documents/HW3/simulation/modelsim/HW3.vo
+#         Searched libraries:
+#             C:/Users/Hunter/Documents/HW3/simulation/modelsim/rtl_work
+# Error loading design
+# End time: 11:58:35 on Sep 11,2026, Elapsed time: 0:00:01
+# Errors: 66, Warnings: 0
+vcom -reportprogress 300 -work work C:/Users/Hunter/Documents/HW3/Main.vhd
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 11:58:56 on Sep 11,2026
+# vcom -reportprogress 300 -work work C:/Users/Hunter/Documents/HW3/Main.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Main
+# -- Compiling architecture Behavior of Main
+# End time: 11:58:56 on Sep 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.main
+# vsim -gui -l msim_transcript work.main 
+# Start time: 11:59:08 on Sep 11,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.main(behavior)
+# Loading work.counter(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading lpm.lpm_components
+# Loading lpm.lpm_common_conversion(body)
+# Loading lpm.lpm_counter(lpm_syn)
+# Loading ieee.numeric_std(body)
+# Loading work.binary_to_bcd(rtl)
+# Loading work.seven_led(behavior)
+do run.do
+# ** Error: Missing signal name or pattern.
+# Error in macro ./run.do line 1
+# Missing signal name or pattern.
+#     while executing
+# "add wave * -r"
+add wave * -r
+# Missing signal name or pattern.
+do run.do
+# ** Error: Missing signal name or pattern.
+# Error in macro ./run.do line 1
+# Missing signal name or pattern.
+#     while executing
+# "add wave * -r"
+add wave -position end sim:/main/BinToDigit/*
+run run.do
+# Invalid time value: run.do
+add wave -position end  sim:/main/Increment
+add wave -position end  sim:/main/Reset
+add wave -position end  sim:/main/Count_Binary
+add wave -position end  sim:/main/Count_7Seg
+run run.o
+# Invalid time value: run.o
+vsim -gui -l msim_transcript work.main
+# End time: 12:02:16 on Sep 11,2026, Elapsed time: 0:03:08
+# Errors: 9, Warnings: 0
+# vsim -gui -l msim_transcript work.main 
+# Start time: 12:02:17 on Sep 11,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.main(behavior)
+# Loading work.counter(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading lpm.lpm_components
+# Loading lpm.lpm_common_conversion(body)
+# Loading lpm.lpm_counter(lpm_syn)
+# Loading ieee.numeric_std(body)
+# Loading work.binary_to_bcd(rtl)
+# Loading work.seven_led(behavior)
+run run.o
+# Invalid time value: run.o
+run run.o
+# Invalid time value: run.o
+run run.do
+# Invalid time value: run.do
+run run.do
+# Invalid time value: run.do
+do run.do
+# ** Error: Missing signal name or pattern.
+# Error in macro ./run.do line 1
+# Missing signal name or pattern.
+#     while executing
+# "add wave * -r"
+vsim -gui -l msim_transcript work.main
+# End time: 12:02:56 on Sep 11,2026, Elapsed time: 0:00:39
+# Errors: 7, Warnings: 0
+# vsim -gui -l msim_transcript work.main 
+# Start time: 12:02:57 on Sep 11,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.main(behavior)
+# Loading work.counter(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading lpm.lpm_components
+# Loading lpm.lpm_common_conversion(body)
+# Loading lpm.lpm_counter(lpm_syn)
+# Loading ieee.numeric_std(body)
+# Loading work.binary_to_bcd(rtl)
+# Loading work.seven_led(behavior)
+do run.o
+# Cannot open macro file: run.o
+do run.do
+# ** Error: Missing signal name or pattern.
+# Error in macro ./run.do line 1
+# Missing signal name or pattern.
+#     while executing
+# "add wave * -r"
+add wave * -r
+# Missing signal name or pattern.
+force Increment 0 0ns, 1 20ns -repeat 40ns
+force Reset 0 0ns, 1 1000ns, 0 1010ns
+
+run 5000ns
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+do run.o
+# Cannot open macro file: run.o
+clear
+# invalid command name "clear"
+do run.do
+# ** Error: Missing signal name or pattern.
+# Error in macro ./run.do line 1
+# Missing signal name or pattern.
+#     while executing
+# "add wave * -r"
+restart 0f
+restart -f
+delete wave *
+clear
+# invalid command name "clear"
+do run.do
+# ** Error: Missing signal name or pattern.
+# Error in macro ./run.do line 1
+# Missing signal name or pattern.
+#     while executing
+# "add wave * -r"
+add wave *
+remove wave *
+# wrong # args: should be "remove_cr file_buf"
+wave remove *
+# unknown or ambiguous subcommand "remove": must be activecursor, addcursor, clipboard, collapse, configcursor, create, cursor, cursorconfig, cursortime, deletecursor, edit, editwrite, expand, export, group, guiObjGetUPFInfo, guiObjHasUPFInfo, import, interrupt, map, modify, pah, positioncursor, refresh, seecursor, seetime, sort, ungroup, write, zoom, zoomcursor, zoomfull, zoomin, zoomlast, zoomout, or zoomrange
+delete wave *
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+do run.do
+vcom -reportprogress 300 -work work C:/Users/Hunter/Documents/HW3/Main.vhd
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 12:15:59 on Sep 11,2026
+# vcom -reportprogress 300 -work work C:/Users/Hunter/Documents/HW3/Main.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Main
+# -- Compiling architecture Behavior of Main
+# End time: 12:15:59 on Sep 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+do run.do
+vsim -gui -l msim_transcript work.main
+# End time: 12:16:19 on Sep 11,2026, Elapsed time: 0:13:22
+# Errors: 16, Warnings: 20
+# vsim -gui -l msim_transcript work.main 
+# Start time: 12:16:20 on Sep 11,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.main(behavior)
+# Loading work.counter(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading lpm.lpm_components
+# Loading lpm.lpm_common_conversion(body)
+# Loading lpm.lpm_counter(lpm_syn)
+# Loading ieee.numeric_std(body)
+# Loading work.binary_to_bcd(rtl)
+# Loading work.seven_led(behavior)
+do run.do
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+# ** Warning: NUMERIC_STD.">=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /main/BinToDigit
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW3/simulation/modelsim/wave.do
+do run.do
+do run.do
+do run.do
+do run.do
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW3/simulation/modelsim/wave.do

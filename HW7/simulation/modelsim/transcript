@@ -1,0 +1,76 @@
+# Compile of aram.vhd was successful.
+# Compile of Audio.vhd failed with 7 errors.
+# Compile of Audio_Gen.vhd failed with 11 errors.
+# Compile of AudioPLL.vhd was successful.
+# Compile of BlockMemory.vhd was successful.
+# Compile of circular_FIFO.vhd was successful.
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter17b.vhd was successful.
+# Compile of Echo_Test.vhd failed with 4 errors.
+# Compile of FIFO.vhd was successful.
+# Compile of i2c.vhd was successful.
+# Compile of random_LCG.vhd was successful.
+# Compile of random_LFSR.vhd was successful.
+# Compile of Wavetable.vhd was successful.
+# 14 compiles, 3 failed with 22 errors.
+# Compile of aram.vhd was successful.
+# Compile of Audio.vhd was successful.
+# Compile of Audio_Gen.vhd failed with 8 errors.
+# Compile of AudioPLL.vhd was successful.
+# Compile of BlockMemory.vhd was successful.
+# Compile of circular_FIFO.vhd was successful.
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter17b.vhd was successful.
+# Compile of Echo_Test.vhd failed with 2 errors.
+# Compile of FIFO.vhd was successful.
+# Compile of i2c.vhd was successful.
+# Compile of random_LCG.vhd was successful.
+# Compile of random_LFSR.vhd was successful.
+# Compile of Wavetable.vhd was successful.
+# 14 compiles, 2 failed with 10 errors.
+# Compile of aram.vhd was successful.
+# Compile of Audio.vhd was successful.
+# Compile of Audio_Gen.vhd failed with 8 errors.
+# Compile of AudioPLL.vhd was successful.
+# Compile of BlockMemory.vhd was successful.
+# Compile of circular_FIFO.vhd was successful.
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter17b.vhd was successful.
+# Compile of Echo_Test.vhd was successful.
+# Compile of FIFO.vhd was successful.
+# Compile of i2c.vhd was successful.
+# Compile of random_LCG.vhd was successful.
+# Compile of random_LFSR.vhd was successful.
+# Compile of Wavetable.vhd was successful.
+# 14 compiles, 1 failed with 8 errors.
+# Compile of aram.vhd was successful.
+# Compile of Audio.vhd was successful.
+# Compile of Audio_Gen.vhd failed with 4 errors.
+# Compile of AudioPLL.vhd was successful.
+# Compile of BlockMemory.vhd was successful.
+# Compile of circular_FIFO.vhd was successful.
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter17b.vhd was successful.
+# Compile of Echo_Test.vhd was successful.
+# Compile of FIFO.vhd was successful.
+# Compile of i2c.vhd was successful.
+# Compile of random_LCG.vhd was successful.
+# Compile of random_LFSR.vhd was successful.
+# Compile of Wavetable.vhd was successful.
+# 14 compiles, 1 failed with 4 errors.
+# Compile of aram.vhd was successful.
+# Compile of Audio.vhd was successful.
+# Compile of Audio_Gen.vhd was successful.
+# Compile of AudioPLL.vhd was successful.
+# Compile of BlockMemory.vhd was successful.
+# Compile of circular_FIFO.vhd was successful.
+# Compile of Counter3b.vhd was successful.
+# Compile of Counter17b.vhd was successful.
+# Compile of Echo_Test.vhd was successful.
+# Compile of FIFO.vhd was successful.
+# Compile of i2c.vhd was successful.
+# Compile of random_LCG.vhd was successful.
+# Compile of random_LFSR.vhd was successful.
+# Compile of Wavetable.vhd was successful.
+# 14 compiles, 0 failed with no errors.
+vsim -gui -l msim_transcript work.echo_test

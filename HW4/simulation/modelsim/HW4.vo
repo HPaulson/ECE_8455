@@ -1,0 +1,3181 @@
+// Copyright (C) 2018  Intel Corporation. All rights reserved.
+// Your use of Intel Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Intel Program License 
+// Subscription Agreement, the Intel Quartus Prime License Agreement,
+// the Intel FPGA IP License Agreement, or other applicable license
+// agreement, including, without limitation, that your use is for
+// the sole purpose of programming logic devices manufactured by
+// Intel and sold by Intel or its authorized distributors.  Please
+// refer to the applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus Prime"
+// VERSION "Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition"
+
+// DATE "09/18/2026 18:52:07"
+
+// 
+// Device: Altera 5CSEMA5F31C6 Package FBGA896
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module HW4 (
+	CLOCK_50,
+	KEY,
+	HEX0,
+	HEX1,
+	HEX2,
+	HEX3,
+	HEX4,
+	HEX5);
+input 	CLOCK_50;
+input 	[3:0] KEY;
+output 	[0:6] HEX0;
+output 	[0:6] HEX1;
+output 	[0:6] HEX2;
+output 	[0:6] HEX3;
+output 	[0:6] HEX4;
+output 	[0:6] HEX5;
+
+// Design Ports Information
+// KEY[0]	=>  Location: PIN_AA14,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// KEY[1]	=>  Location: PIN_AA15,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// KEY[2]	=>  Location: PIN_W15,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// HEX0[6]	=>  Location: PIN_AH28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX0[5]	=>  Location: PIN_AG28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX0[4]	=>  Location: PIN_AF28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX0[3]	=>  Location: PIN_AG27,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX0[2]	=>  Location: PIN_AE28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX0[1]	=>  Location: PIN_AE27,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX0[0]	=>  Location: PIN_AE26,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX1[6]	=>  Location: PIN_AD27,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX1[5]	=>  Location: PIN_AF30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX1[4]	=>  Location: PIN_AF29,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX1[3]	=>  Location: PIN_AG30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX1[2]	=>  Location: PIN_AH30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX1[1]	=>  Location: PIN_AH29,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX1[0]	=>  Location: PIN_AJ29,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX2[6]	=>  Location: PIN_AC30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX2[5]	=>  Location: PIN_AC29,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX2[4]	=>  Location: PIN_AD30,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX2[3]	=>  Location: PIN_AC28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX2[2]	=>  Location: PIN_AD29,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX2[1]	=>  Location: PIN_AE29,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX2[0]	=>  Location: PIN_AB23,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX3[6]	=>  Location: PIN_AB22,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX3[5]	=>  Location: PIN_AB25,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX3[4]	=>  Location: PIN_AB28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX3[3]	=>  Location: PIN_AC25,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX3[2]	=>  Location: PIN_AD25,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX3[1]	=>  Location: PIN_AC27,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX3[0]	=>  Location: PIN_AD26,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX4[6]	=>  Location: PIN_W25,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX4[5]	=>  Location: PIN_V23,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX4[4]	=>  Location: PIN_W24,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX4[3]	=>  Location: PIN_W22,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX4[2]	=>  Location: PIN_Y24,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX4[1]	=>  Location: PIN_Y23,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX4[0]	=>  Location: PIN_AA24,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX5[6]	=>  Location: PIN_AA25,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX5[5]	=>  Location: PIN_AA26,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX5[4]	=>  Location: PIN_AB26,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX5[3]	=>  Location: PIN_AB27,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX5[2]	=>  Location: PIN_Y27,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX5[1]	=>  Location: PIN_AA28,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// HEX5[0]	=>  Location: PIN_V25,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 16mA
+// KEY[3]	=>  Location: PIN_Y16,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// CLOCK_50	=>  Location: PIN_AF14,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \KEY[0]~input_o ;
+wire \KEY[1]~input_o ;
+wire \KEY[2]~input_o ;
+wire \~QUARTUS_CREATED_GND~I_combout ;
+wire \CLOCK_50~input_o ;
+wire \CLOCK_50~inputCLKENA0_outclk ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita25~sumout ;
+wire \LessThan0~4_combout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~sumout ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~COUT ;
+wire \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~sumout ;
+wire \LessThan0~2_combout ;
+wire \LessThan0~1_combout ;
+wire \LessThan0~0_combout ;
+wire \LessThan0~3_combout ;
+wire \KEY[3]~input_o ;
+wire \clk_1Hz~combout ;
+wire \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~sumout ;
+wire \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT ;
+wire \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1~sumout ;
+wire \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT ;
+wire \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita2~sumout ;
+wire \Mux4~0_combout ;
+wire \HEX0[6]$latch~combout ;
+wire \Mux1~0_combout ;
+wire \HEX0[5]$latch~combout ;
+wire \Mux2~0_combout ;
+wire \HEX0[4]$latch~combout ;
+wire \Mux5~0_combout ;
+wire \HEX0[2]$latch~combout ;
+wire \Mux6~0_combout ;
+wire \HEX0[0]$latch~combout ;
+wire \Mux10~0_combout ;
+wire \HEX1[5]$latch~combout ;
+wire \Mux9~0_combout ;
+wire \HEX1[4]$latch~combout ;
+wire \Mux10~1_combout ;
+wire \HEX1[0]$latch~combout ;
+wire \Mux11~0_combout ;
+wire \HEX2[5]$latch~combout ;
+wire \Mux12~0_combout ;
+wire \HEX2[4]$latch~combout ;
+wire \Mux13~0_combout ;
+wire \HEX2[0]$latch~combout ;
+wire \HEX3[5]$latch~combout ;
+wire \HEX3[4]$latch~combout ;
+wire \Mux16~0_combout ;
+wire \HEX3[0]$latch~combout ;
+wire \Mux17~0_combout ;
+wire \HEX4[5]$latch~combout ;
+wire \HEX4[4]$latch~combout ;
+wire \Mux12~1_combout ;
+wire \HEX4[0]$latch~combout ;
+wire \HEX5[4]$latch~combout ;
+wire [25:0] \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit ;
+wire [2:0] \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit ;
+
+
+// Location: IOOBUF_X89_Y4_N96
+cyclonev_io_obuf \HEX0[6]~output (
+	.i(\HEX0[6]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX0[6]),
+	.obar());
+// synopsys translate_off
+defparam \HEX0[6]~output .bus_hold = "false";
+defparam \HEX0[6]~output .open_drain_output = "false";
+defparam \HEX0[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y13_N39
+cyclonev_io_obuf \HEX0[5]~output (
+	.i(\HEX0[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX0[5]),
+	.obar());
+// synopsys translate_off
+defparam \HEX0[5]~output .bus_hold = "false";
+defparam \HEX0[5]~output .open_drain_output = "false";
+defparam \HEX0[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y13_N56
+cyclonev_io_obuf \HEX0[4]~output (
+	.i(\HEX0[4]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX0[4]),
+	.obar());
+// synopsys translate_off
+defparam \HEX0[4]~output .bus_hold = "false";
+defparam \HEX0[4]~output .open_drain_output = "false";
+defparam \HEX0[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y4_N79
+cyclonev_io_obuf \HEX0[3]~output (
+	.i(\HEX0[6]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX0[3]),
+	.obar());
+// synopsys translate_off
+defparam \HEX0[3]~output .bus_hold = "false";
+defparam \HEX0[3]~output .open_drain_output = "false";
+defparam \HEX0[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y11_N96
+cyclonev_io_obuf \HEX0[2]~output (
+	.i(\HEX0[2]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX0[2]),
+	.obar());
+// synopsys translate_off
+defparam \HEX0[2]~output .bus_hold = "false";
+defparam \HEX0[2]~output .open_drain_output = "false";
+defparam \HEX0[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y11_N79
+cyclonev_io_obuf \HEX0[1]~output (
+	.i(\HEX0[2]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX0[1]),
+	.obar());
+// synopsys translate_off
+defparam \HEX0[1]~output .bus_hold = "false";
+defparam \HEX0[1]~output .open_drain_output = "false";
+defparam \HEX0[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y8_N39
+cyclonev_io_obuf \HEX0[0]~output (
+	.i(\HEX0[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX0[0]),
+	.obar());
+// synopsys translate_off
+defparam \HEX0[0]~output .bus_hold = "false";
+defparam \HEX0[0]~output .open_drain_output = "false";
+defparam \HEX0[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y8_N56
+cyclonev_io_obuf \HEX1[6]~output (
+	.i(\HEX0[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX1[6]),
+	.obar());
+// synopsys translate_off
+defparam \HEX1[6]~output .bus_hold = "false";
+defparam \HEX1[6]~output .open_drain_output = "false";
+defparam \HEX1[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y15_N56
+cyclonev_io_obuf \HEX1[5]~output (
+	.i(\HEX1[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX1[5]),
+	.obar());
+// synopsys translate_off
+defparam \HEX1[5]~output .bus_hold = "false";
+defparam \HEX1[5]~output .open_drain_output = "false";
+defparam \HEX1[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y15_N39
+cyclonev_io_obuf \HEX1[4]~output (
+	.i(\HEX1[4]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX1[4]),
+	.obar());
+// synopsys translate_off
+defparam \HEX1[4]~output .bus_hold = "false";
+defparam \HEX1[4]~output .open_drain_output = "false";
+defparam \HEX1[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y16_N56
+cyclonev_io_obuf \HEX1[3]~output (
+	.i(\HEX0[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX1[3]),
+	.obar());
+// synopsys translate_off
+defparam \HEX1[3]~output .bus_hold = "false";
+defparam \HEX1[3]~output .open_drain_output = "false";
+defparam \HEX1[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y16_N39
+cyclonev_io_obuf \HEX1[2]~output (
+	.i(\HEX0[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX1[2]),
+	.obar());
+// synopsys translate_off
+defparam \HEX1[2]~output .bus_hold = "false";
+defparam \HEX1[2]~output .open_drain_output = "false";
+defparam \HEX1[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y6_N56
+cyclonev_io_obuf \HEX1[1]~output (
+	.i(\HEX0[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX1[1]),
+	.obar());
+// synopsys translate_off
+defparam \HEX1[1]~output .bus_hold = "false";
+defparam \HEX1[1]~output .open_drain_output = "false";
+defparam \HEX1[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y6_N39
+cyclonev_io_obuf \HEX1[0]~output (
+	.i(\HEX1[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX1[0]),
+	.obar());
+// synopsys translate_off
+defparam \HEX1[0]~output .bus_hold = "false";
+defparam \HEX1[0]~output .open_drain_output = "false";
+defparam \HEX1[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y25_N56
+cyclonev_io_obuf \HEX2[6]~output (
+	.i(\HEX1[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX2[6]),
+	.obar());
+// synopsys translate_off
+defparam \HEX2[6]~output .bus_hold = "false";
+defparam \HEX2[6]~output .open_drain_output = "false";
+defparam \HEX2[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y20_N96
+cyclonev_io_obuf \HEX2[5]~output (
+	.i(\HEX2[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX2[5]),
+	.obar());
+// synopsys translate_off
+defparam \HEX2[5]~output .bus_hold = "false";
+defparam \HEX2[5]~output .open_drain_output = "false";
+defparam \HEX2[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y25_N39
+cyclonev_io_obuf \HEX2[4]~output (
+	.i(\HEX2[4]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX2[4]),
+	.obar());
+// synopsys translate_off
+defparam \HEX2[4]~output .bus_hold = "false";
+defparam \HEX2[4]~output .open_drain_output = "false";
+defparam \HEX2[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y20_N79
+cyclonev_io_obuf \HEX2[3]~output (
+	.i(\HEX1[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX2[3]),
+	.obar());
+// synopsys translate_off
+defparam \HEX2[3]~output .bus_hold = "false";
+defparam \HEX2[3]~output .open_drain_output = "false";
+defparam \HEX2[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y23_N56
+cyclonev_io_obuf \HEX2[2]~output (
+	.i(\HEX1[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX2[2]),
+	.obar());
+// synopsys translate_off
+defparam \HEX2[2]~output .bus_hold = "false";
+defparam \HEX2[2]~output .open_drain_output = "false";
+defparam \HEX2[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y23_N39
+cyclonev_io_obuf \HEX2[1]~output (
+	.i(\HEX1[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX2[1]),
+	.obar());
+// synopsys translate_off
+defparam \HEX2[1]~output .bus_hold = "false";
+defparam \HEX2[1]~output .open_drain_output = "false";
+defparam \HEX2[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y9_N22
+cyclonev_io_obuf \HEX2[0]~output (
+	.i(\HEX2[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX2[0]),
+	.obar());
+// synopsys translate_off
+defparam \HEX2[0]~output .bus_hold = "false";
+defparam \HEX2[0]~output .open_drain_output = "false";
+defparam \HEX2[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y9_N5
+cyclonev_io_obuf \HEX3[6]~output (
+	.i(\HEX2[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX3[6]),
+	.obar());
+// synopsys translate_off
+defparam \HEX3[6]~output .bus_hold = "false";
+defparam \HEX3[6]~output .open_drain_output = "false";
+defparam \HEX3[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y11_N62
+cyclonev_io_obuf \HEX3[5]~output (
+	.i(\HEX3[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX3[5]),
+	.obar());
+// synopsys translate_off
+defparam \HEX3[5]~output .bus_hold = "false";
+defparam \HEX3[5]~output .open_drain_output = "false";
+defparam \HEX3[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y21_N39
+cyclonev_io_obuf \HEX3[4]~output (
+	.i(\HEX3[4]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX3[4]),
+	.obar());
+// synopsys translate_off
+defparam \HEX3[4]~output .bus_hold = "false";
+defparam \HEX3[4]~output .open_drain_output = "false";
+defparam \HEX3[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y4_N62
+cyclonev_io_obuf \HEX3[3]~output (
+	.i(\HEX2[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX3[3]),
+	.obar());
+// synopsys translate_off
+defparam \HEX3[3]~output .bus_hold = "false";
+defparam \HEX3[3]~output .open_drain_output = "false";
+defparam \HEX3[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y4_N45
+cyclonev_io_obuf \HEX3[2]~output (
+	.i(\HEX2[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX3[2]),
+	.obar());
+// synopsys translate_off
+defparam \HEX3[2]~output .bus_hold = "false";
+defparam \HEX3[2]~output .open_drain_output = "false";
+defparam \HEX3[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y16_N22
+cyclonev_io_obuf \HEX3[1]~output (
+	.i(\HEX2[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX3[1]),
+	.obar());
+// synopsys translate_off
+defparam \HEX3[1]~output .bus_hold = "false";
+defparam \HEX3[1]~output .open_drain_output = "false";
+defparam \HEX3[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y16_N5
+cyclonev_io_obuf \HEX3[0]~output (
+	.i(\HEX3[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX3[0]),
+	.obar());
+// synopsys translate_off
+defparam \HEX3[0]~output .bus_hold = "false";
+defparam \HEX3[0]~output .open_drain_output = "false";
+defparam \HEX3[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y20_N45
+cyclonev_io_obuf \HEX4[6]~output (
+	.i(\HEX3[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX4[6]),
+	.obar());
+// synopsys translate_off
+defparam \HEX4[6]~output .bus_hold = "false";
+defparam \HEX4[6]~output .open_drain_output = "false";
+defparam \HEX4[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y15_N5
+cyclonev_io_obuf \HEX4[5]~output (
+	.i(\HEX4[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX4[5]),
+	.obar());
+// synopsys translate_off
+defparam \HEX4[5]~output .bus_hold = "false";
+defparam \HEX4[5]~output .open_drain_output = "false";
+defparam \HEX4[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y15_N22
+cyclonev_io_obuf \HEX4[4]~output (
+	.i(\HEX4[4]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX4[4]),
+	.obar());
+// synopsys translate_off
+defparam \HEX4[4]~output .bus_hold = "false";
+defparam \HEX4[4]~output .open_drain_output = "false";
+defparam \HEX4[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y8_N22
+cyclonev_io_obuf \HEX4[3]~output (
+	.i(\HEX3[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX4[3]),
+	.obar());
+// synopsys translate_off
+defparam \HEX4[3]~output .bus_hold = "false";
+defparam \HEX4[3]~output .open_drain_output = "false";
+defparam \HEX4[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y13_N22
+cyclonev_io_obuf \HEX4[2]~output (
+	.i(\HEX3[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX4[2]),
+	.obar());
+// synopsys translate_off
+defparam \HEX4[2]~output .bus_hold = "false";
+defparam \HEX4[2]~output .open_drain_output = "false";
+defparam \HEX4[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y13_N5
+cyclonev_io_obuf \HEX4[1]~output (
+	.i(\HEX3[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX4[1]),
+	.obar());
+// synopsys translate_off
+defparam \HEX4[1]~output .bus_hold = "false";
+defparam \HEX4[1]~output .open_drain_output = "false";
+defparam \HEX4[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y11_N45
+cyclonev_io_obuf \HEX4[0]~output (
+	.i(\HEX4[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX4[0]),
+	.obar());
+// synopsys translate_off
+defparam \HEX4[0]~output .bus_hold = "false";
+defparam \HEX4[0]~output .open_drain_output = "false";
+defparam \HEX4[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y9_N39
+cyclonev_io_obuf \HEX5[6]~output (
+	.i(\HEX4[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX5[6]),
+	.obar());
+// synopsys translate_off
+defparam \HEX5[6]~output .bus_hold = "false";
+defparam \HEX5[6]~output .open_drain_output = "false";
+defparam \HEX5[6]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y23_N5
+cyclonev_io_obuf \HEX5[5]~output (
+	.i(\HEX0[6]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX5[5]),
+	.obar());
+// synopsys translate_off
+defparam \HEX5[5]~output .bus_hold = "false";
+defparam \HEX5[5]~output .open_drain_output = "false";
+defparam \HEX5[5]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y9_N56
+cyclonev_io_obuf \HEX5[4]~output (
+	.i(\HEX5[4]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX5[4]),
+	.obar());
+// synopsys translate_off
+defparam \HEX5[4]~output .bus_hold = "false";
+defparam \HEX5[4]~output .open_drain_output = "false";
+defparam \HEX5[4]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y23_N22
+cyclonev_io_obuf \HEX5[3]~output (
+	.i(\HEX4[5]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX5[3]),
+	.obar());
+// synopsys translate_off
+defparam \HEX5[3]~output .bus_hold = "false";
+defparam \HEX5[3]~output .open_drain_output = "false";
+defparam \HEX5[3]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y25_N22
+cyclonev_io_obuf \HEX5[2]~output (
+	.i(\HEX4[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX5[2]),
+	.obar());
+// synopsys translate_off
+defparam \HEX5[2]~output .bus_hold = "false";
+defparam \HEX5[2]~output .open_drain_output = "false";
+defparam \HEX5[2]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y21_N56
+cyclonev_io_obuf \HEX5[1]~output (
+	.i(\HEX4[0]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX5[1]),
+	.obar());
+// synopsys translate_off
+defparam \HEX5[1]~output .bus_hold = "false";
+defparam \HEX5[1]~output .open_drain_output = "false";
+defparam \HEX5[1]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X89_Y20_N62
+cyclonev_io_obuf \HEX5[0]~output (
+	.i(\HEX0[2]$latch~combout ),
+	.oe(vcc),
+	.dynamicterminationcontrol(gnd),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.parallelterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(HEX5[0]),
+	.obar());
+// synopsys translate_off
+defparam \HEX5[0]~output .bus_hold = "false";
+defparam \HEX5[0]~output .open_drain_output = "false";
+defparam \HEX5[0]~output .shift_series_termination_control = "false";
+// synopsys translate_on
+
+// Location: IOIBUF_X32_Y0_N1
+cyclonev_io_ibuf \CLOCK_50~input (
+	.i(CLOCK_50),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\CLOCK_50~input_o ));
+// synopsys translate_off
+defparam \CLOCK_50~input .bus_hold = "false";
+defparam \CLOCK_50~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: CLKCTRL_G6
+cyclonev_clkena \CLOCK_50~inputCLKENA0 (
+	.inclk(\CLOCK_50~input_o ),
+	.ena(vcc),
+	.outclk(\CLOCK_50~inputCLKENA0_outclk ),
+	.enaout());
+// synopsys translate_off
+defparam \CLOCK_50~inputCLKENA0 .clock_type = "global clock";
+defparam \CLOCK_50~inputCLKENA0 .disable_mode = "low";
+defparam \CLOCK_50~inputCLKENA0 .ena_register_mode = "always enabled";
+defparam \CLOCK_50~inputCLKENA0 .ena_register_power_up = "high";
+defparam \CLOCK_50~inputCLKENA0 .test_syn = "high";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N30
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] ) + ( VCC ) + ( !VCC ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] ) + ( VCC ) + ( !VCC ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0 .lut_mask = 64'h00000000000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N18
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [16] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [16] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [16]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N21
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [17] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [17] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [17]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N23
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[17] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [17]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[17] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[17] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N24
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [18] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [18] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [18]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita17~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N26
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[18] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [18]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[18] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[18] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N27
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [19] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [19] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [19]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita18~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N29
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[19] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [19]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[19] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[19] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N30
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [20] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [20] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~COUT  ))
+
+	.dataa(gnd),
+	.datab(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [20]),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita19~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20 .lut_mask = 64'h0000FFFF00003333;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N32
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[20] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [20]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[20] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[20] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N33
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [21] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [21] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~COUT  ))
+
+	.dataa(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [21]),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita20~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21 .lut_mask = 64'h0000FFFF00005555;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N35
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[21] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [21]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[21] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[21] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N36
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [22] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [22] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [22]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita21~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N38
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[22] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [22]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[22] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[22] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N39
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [23] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [23] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [23]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita22~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N41
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[23] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [23]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[23] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[23] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N42
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [24] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [24] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~COUT  ))
+
+	.dataa(gnd),
+	.datab(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [24]),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita23~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24 .lut_mask = 64'h0000FFFF00003333;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N44
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[24] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [24]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[24] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[24] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N45
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita25 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita25~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [25] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [25]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita24~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita25~sumout ),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita25 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita25 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita25 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N47
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[25] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita25~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [25]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[25] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[25] .power_up = "low";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N18
+cyclonev_lcell_comb \LessThan0~4 (
+// Equation(s):
+// \LessThan0~4_combout  = ( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [25] & ( \LessThan0~3_combout  ) ) # ( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [25] & ( !\LessThan0~3_combout  & ( 
+// \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [24] ) ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [24]),
+	.datad(gnd),
+	.datae(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [25]),
+	.dataf(!\LessThan0~3_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\LessThan0~4_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \LessThan0~4 .extended_lut = "off";
+defparam \LessThan0~4 .lut_mask = 64'h00000F0F0000FFFF;
+defparam \LessThan0~4 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N2
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[0] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(gnd),
+	.asdata(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~sumout ),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[0] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[0] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N33
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N14
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[1] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(gnd),
+	.asdata(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~sumout ),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[1] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[1] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N36
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N23
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[2] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(gnd),
+	.asdata(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~sumout ),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[2] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[2] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N39
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [3] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [3] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [3]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita2~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N41
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[3] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [3]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[3] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[3] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N42
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [4] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [4] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [4]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita3~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N43
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[4] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [4]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[4] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[4] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N45
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [5] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [5] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [5]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita4~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N47
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[5] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [5]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[5] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[5] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N48
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [6] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [6] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [6]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita5~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N50
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[6] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [6]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[6] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[6] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N51
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [7] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [7] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~COUT  ))
+
+	.dataa(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [7]),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita6~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7 .lut_mask = 64'h0000FFFF00005555;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N53
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[7] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [7]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[7] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[7] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N54
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [8] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [8] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [8]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita7~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N56
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[8] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [8]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[8] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[8] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N57
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [9] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [9] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [9]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita8~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y15_N59
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[9] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [9]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[9] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[9] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N0
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [10] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [10] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [10]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita9~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N2
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[10] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [10]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[10] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[10] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N3
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [11] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [11] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [11]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita10~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N5
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[11] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [11]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[11] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[11] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N6
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [12] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [12] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~COUT  ))
+
+	.dataa(gnd),
+	.datab(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [12]),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita11~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12 .lut_mask = 64'h0000FFFF00003333;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N8
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[12] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [12]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[12] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[12] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N9
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [13] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [13] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [13]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita12~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N11
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[13] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [13]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[13] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[13] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N12
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [14] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [14] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~COUT  ))
+
+	.dataa(gnd),
+	.datab(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [14]),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita13~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14 .lut_mask = 64'h0000FFFF00003333;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N14
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[14] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [14]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[14] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[14] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N15
+cyclonev_lcell_comb \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15 (
+// Equation(s):
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~sumout  = SUM(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [15] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~COUT  ))
+// \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~COUT  = CARRY(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [15] ) + ( GND ) + ( \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [15]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita14~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~sumout ),
+	.cout(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15 .extended_lut = "off";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N17
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[15] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita15~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [15]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[15] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[15] .power_up = "low";
+// synopsys translate_on
+
+// Location: FF_X87_Y14_N20
+dffeas \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[16] (
+	.clk(\CLOCK_50~inputCLKENA0_outclk ),
+	.d(\Clock|LPM_COUNTER_component|auto_generated|counter_comb_bita16~sumout ),
+	.asdata(vcc),
+	.clrn(!\LessThan0~4_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [16]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[16] .is_wysiwyg = "true";
+defparam \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit[16] .power_up = "low";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N51
+cyclonev_lcell_comb \LessThan0~2 (
+// Equation(s):
+// \LessThan0~2_combout  = ( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [22] & ( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [21] & ( (\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [23] & 
+// (\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [20] & \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [19])) ) ) )
+
+	.dataa(gnd),
+	.datab(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [23]),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [20]),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [19]),
+	.datae(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [22]),
+	.dataf(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [21]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\LessThan0~2_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \LessThan0~2 .extended_lut = "off";
+defparam \LessThan0~2 .lut_mask = 64'h0000000000000003;
+defparam \LessThan0~2 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y14_N57
+cyclonev_lcell_comb \LessThan0~1 (
+// Equation(s):
+// \LessThan0~1_combout  = ( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [15] & ( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [14] & ( (\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [13] & 
+// \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [12]) ) ) )
+
+	.dataa(gnd),
+	.datab(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [13]),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [12]),
+	.datad(gnd),
+	.datae(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [15]),
+	.dataf(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [14]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\LessThan0~1_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \LessThan0~1 .extended_lut = "off";
+defparam \LessThan0~1 .lut_mask = 64'h0000000000000303;
+defparam \LessThan0~1 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N15
+cyclonev_lcell_comb \LessThan0~0 (
+// Equation(s):
+// \LessThan0~0_combout  = ( !\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [8] & ( !\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [9] & ( (!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [10] & 
+// (!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [7] & !\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [11])) ) ) )
+
+	.dataa(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [10]),
+	.datab(gnd),
+	.datac(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [7]),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [11]),
+	.datae(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [8]),
+	.dataf(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [9]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\LessThan0~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \LessThan0~0 .extended_lut = "off";
+defparam \LessThan0~0 .lut_mask = 64'hA000000000000000;
+defparam \LessThan0~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N24
+cyclonev_lcell_comb \LessThan0~3 (
+// Equation(s):
+// \LessThan0~3_combout  = ( \LessThan0~1_combout  & ( \LessThan0~0_combout  & ( (\LessThan0~2_combout  & (((\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [16] & \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [17])) # 
+// (\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [18]))) ) ) ) # ( !\LessThan0~1_combout  & ( \LessThan0~0_combout  & ( (\LessThan0~2_combout  & (((\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [16] & 
+// \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [17])) # (\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [18]))) ) ) ) # ( \LessThan0~1_combout  & ( !\LessThan0~0_combout  & ( (\LessThan0~2_combout  & 
+// ((\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [18]) # (\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [17]))) ) ) ) # ( !\LessThan0~1_combout  & ( !\LessThan0~0_combout  & ( (\LessThan0~2_combout  & 
+// (((\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [16] & \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [17])) # (\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [18]))) ) ) )
+
+	.dataa(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [16]),
+	.datab(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [17]),
+	.datac(!\LessThan0~2_combout ),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [18]),
+	.datae(!\LessThan0~1_combout ),
+	.dataf(!\LessThan0~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\LessThan0~3_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \LessThan0~3 .extended_lut = "off";
+defparam \LessThan0~3 .lut_mask = 64'h010F030F010F010F;
+defparam \LessThan0~3 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: IOIBUF_X40_Y0_N18
+cyclonev_io_ibuf \KEY[3]~input (
+	.i(KEY[3]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\KEY[3]~input_o ));
+// synopsys translate_off
+defparam \KEY[3]~input .bus_hold = "false";
+defparam \KEY[3]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N45
+cyclonev_lcell_comb clk_1Hz(
+// Equation(s):
+// \clk_1Hz~combout  = LCELL(( \Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [25] & ( \KEY[3]~input_o  & ( (\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [24]) # (\LessThan0~3_combout ) ) ) ))
+
+	.dataa(!\LessThan0~3_combout ),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [24]),
+	.datae(!\Clock|LPM_COUNTER_component|auto_generated|counter_reg_bit [25]),
+	.dataf(!\KEY[3]~input_o ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\clk_1Hz~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam clk_1Hz.extended_lut = "off";
+defparam clk_1Hz.lut_mask = 64'h00000000000055FF;
+defparam clk_1Hz.shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N0
+cyclonev_lcell_comb \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0 (
+// Equation(s):
+// \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~sumout  = SUM(( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] ) + ( VCC ) + ( !VCC ))
+// \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT  = CARRY(( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] ) + ( VCC ) + ( !VCC ))
+
+	.dataa(gnd),
+	.datab(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~sumout ),
+	.cout(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0 .extended_lut = "off";
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0 .lut_mask = 64'h0000000000003333;
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X88_Y15_N14
+dffeas \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit[0] (
+	.clk(\clk_1Hz~combout ),
+	.d(gnd),
+	.asdata(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~sumout ),
+	.clrn(!\Mux4~0_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit[0] .is_wysiwyg = "true";
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit[0] .power_up = "low";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N3
+cyclonev_lcell_comb \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1 (
+// Equation(s):
+// \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1~sumout  = SUM(( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) + ( GND ) + ( \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT  ))
+// \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT  = CARRY(( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) + ( GND ) + ( \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita0~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1~sumout ),
+	.cout(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT ),
+	.shareout());
+// synopsys translate_off
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1 .extended_lut = "off";
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1 .lut_mask = 64'h0000FFFF000000FF;
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X88_Y15_N35
+dffeas \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit[1] (
+	.clk(\clk_1Hz~combout ),
+	.d(gnd),
+	.asdata(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1~sumout ),
+	.clrn(!\Mux4~0_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit[1] .is_wysiwyg = "true";
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit[1] .power_up = "low";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N6
+cyclonev_lcell_comb \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita2 (
+// Equation(s):
+// \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita2~sumout  = SUM(( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] ) + ( GND ) + ( \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT  ))
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita1~COUT ),
+	.sharein(gnd),
+	.combout(),
+	.sumout(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita2~sumout ),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita2 .extended_lut = "off";
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita2 .lut_mask = 64'h0000FFFF00000F0F;
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita2 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: FF_X88_Y15_N53
+dffeas \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit[2] (
+	.clk(\clk_1Hz~combout ),
+	.d(gnd),
+	.asdata(\Counter|LPM_COUNTER_component|auto_generated|counter_comb_bita2~sumout ),
+	.clrn(!\Mux4~0_combout ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(vcc),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit[2] .is_wysiwyg = "true";
+defparam \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit[2] .power_up = "low";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N24
+cyclonev_lcell_comb \Mux4~0 (
+// Equation(s):
+// \Mux4~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux4~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux4~0 .extended_lut = "off";
+defparam \Mux4~0 .lut_mask = 64'h000000000F0F0F0F;
+defparam \Mux4~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N12
+cyclonev_lcell_comb \HEX0[6]$latch (
+// Equation(s):
+// \HEX0[6]$latch~combout  = ( \HEX0[6]$latch~combout  & ( (!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]) # (\Mux4~0_combout ) ) ) # ( !\HEX0[6]$latch~combout  & ( (!\Mux4~0_combout  & 
+// !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]) ) )
+
+	.dataa(gnd),
+	.datab(!\Mux4~0_combout ),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\HEX0[6]$latch~combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX0[6]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX0[6]$latch .extended_lut = "off";
+defparam \HEX0[6]$latch .lut_mask = 64'hC0C0C0C0F3F3F3F3;
+defparam \HEX0[6]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N27
+cyclonev_lcell_comb \Mux1~0 (
+// Equation(s):
+// \Mux1~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( (!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]) # (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) ) ) # ( 
+// !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) # (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]) ) )
+
+	.dataa(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux1~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux1~0 .extended_lut = "off";
+defparam \Mux1~0 .lut_mask = 64'h5F5F5F5FAFAFAFAF;
+defparam \Mux1~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N21
+cyclonev_lcell_comb \HEX0[5]$latch (
+// Equation(s):
+// \HEX0[5]$latch~combout  = ( \Mux1~0_combout  & ( (!\Mux4~0_combout ) # (\HEX0[5]$latch~combout ) ) ) # ( !\Mux1~0_combout  & ( (\HEX0[5]$latch~combout  & \Mux4~0_combout ) ) )
+
+	.dataa(!\HEX0[5]$latch~combout ),
+	.datab(gnd),
+	.datac(!\Mux4~0_combout ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Mux1~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX0[5]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX0[5]$latch .extended_lut = "off";
+defparam \HEX0[5]$latch .lut_mask = 64'h05050505F5F5F5F5;
+defparam \HEX0[5]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N9
+cyclonev_lcell_comb \Mux2~0 (
+// Equation(s):
+// \Mux2~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) ) # ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( 
+// (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) # (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]) ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datad(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux2~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux2~0 .extended_lut = "off";
+defparam \Mux2~0 .lut_mask = 64'h0FFF0FFF00FF00FF;
+defparam \Mux2~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N3
+cyclonev_lcell_comb \HEX0[4]$latch (
+// Equation(s):
+// \HEX0[4]$latch~combout  = ( \HEX0[4]$latch~combout  & ( \Mux2~0_combout  ) ) # ( !\HEX0[4]$latch~combout  & ( \Mux2~0_combout  & ( !\Mux4~0_combout  ) ) ) # ( \HEX0[4]$latch~combout  & ( !\Mux2~0_combout  & ( \Mux4~0_combout  ) ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Mux4~0_combout ),
+	.datad(gnd),
+	.datae(!\HEX0[4]$latch~combout ),
+	.dataf(!\Mux2~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX0[4]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX0[4]$latch .extended_lut = "off";
+defparam \HEX0[4]$latch .lut_mask = 64'h00000F0FF0F0FFFF;
+defparam \HEX0[4]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N57
+cyclonev_lcell_comb \Mux5~0 (
+// Equation(s):
+// \Mux5~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux5~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux5~0 .extended_lut = "off";
+defparam \Mux5~0 .lut_mask = 64'h00000000F0F0F0F0;
+defparam \Mux5~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N54
+cyclonev_lcell_comb \HEX0[2]$latch (
+// Equation(s):
+// \HEX0[2]$latch~combout  = ( \Mux5~0_combout  & ( (\Mux4~0_combout  & \HEX0[2]$latch~combout ) ) ) # ( !\Mux5~0_combout  & ( (!\Mux4~0_combout ) # (\HEX0[2]$latch~combout ) ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Mux4~0_combout ),
+	.datad(!\HEX0[2]$latch~combout ),
+	.datae(gnd),
+	.dataf(!\Mux5~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX0[2]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX0[2]$latch .extended_lut = "off";
+defparam \HEX0[2]$latch .lut_mask = 64'hF0FFF0FF000F000F;
+defparam \HEX0[2]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N6
+cyclonev_lcell_comb \Mux6~0 (
+// Equation(s):
+// \Mux6~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux6~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux6~0 .extended_lut = "off";
+defparam \Mux6~0 .lut_mask = 64'h000000000F0F0F0F;
+defparam \Mux6~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N57
+cyclonev_lcell_comb \HEX0[0]$latch (
+// Equation(s):
+// \HEX0[0]$latch~combout  = ( \Mux4~0_combout  & ( \Mux6~0_combout  & ( \HEX0[0]$latch~combout  ) ) ) # ( \Mux4~0_combout  & ( !\Mux6~0_combout  & ( \HEX0[0]$latch~combout  ) ) ) # ( !\Mux4~0_combout  & ( !\Mux6~0_combout  ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\HEX0[0]$latch~combout ),
+	.datad(gnd),
+	.datae(!\Mux4~0_combout ),
+	.dataf(!\Mux6~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX0[0]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX0[0]$latch .extended_lut = "off";
+defparam \HEX0[0]$latch .lut_mask = 64'hFFFF0F0F00000F0F;
+defparam \HEX0[0]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N45
+cyclonev_lcell_comb \Mux10~0 (
+// Equation(s):
+// \Mux10~0_combout  = ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux10~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux10~0 .extended_lut = "off";
+defparam \Mux10~0 .lut_mask = 64'hFF00FF0000000000;
+defparam \Mux10~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N39
+cyclonev_lcell_comb \HEX1[5]$latch (
+// Equation(s):
+// \HEX1[5]$latch~combout  = ( \Mux10~0_combout  & ( (\Mux4~0_combout  & \HEX1[5]$latch~combout ) ) ) # ( !\Mux10~0_combout  & ( (!\Mux4~0_combout ) # (\HEX1[5]$latch~combout ) ) )
+
+	.dataa(!\Mux4~0_combout ),
+	.datab(gnd),
+	.datac(!\HEX1[5]$latch~combout ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Mux10~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX1[5]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX1[5]$latch .extended_lut = "off";
+defparam \HEX1[5]$latch .lut_mask = 64'hAFAFAFAF05050505;
+defparam \HEX1[5]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N48
+cyclonev_lcell_comb \Mux9~0 (
+// Equation(s):
+// \Mux9~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) ) # ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( 
+// (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) # (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]) ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datad(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux9~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux9~0 .extended_lut = "off";
+defparam \Mux9~0 .lut_mask = 64'h0FFF0FFF00FF00FF;
+defparam \Mux9~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N21
+cyclonev_lcell_comb \HEX1[4]$latch (
+// Equation(s):
+// \HEX1[4]$latch~combout  = ( \Mux4~0_combout  & ( \HEX1[4]$latch~combout  ) ) # ( !\Mux4~0_combout  & ( \Mux9~0_combout  ) )
+
+	.dataa(!\Mux9~0_combout ),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\HEX1[4]$latch~combout ),
+	.datae(gnd),
+	.dataf(!\Mux4~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX1[4]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX1[4]$latch .extended_lut = "off";
+defparam \HEX1[4]$latch .lut_mask = 64'h5555555500FF00FF;
+defparam \HEX1[4]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N39
+cyclonev_lcell_comb \Mux10~1 (
+// Equation(s):
+// \Mux10~1_combout  = ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) ) )
+
+	.dataa(gnd),
+	.datab(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux10~1_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux10~1 .extended_lut = "off";
+defparam \Mux10~1 .lut_mask = 64'hCCCC000000000000;
+defparam \Mux10~1 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N48
+cyclonev_lcell_comb \HEX1[0]$latch (
+// Equation(s):
+// \HEX1[0]$latch~combout  = (!\Mux4~0_combout  & (!\Mux10~1_combout )) # (\Mux4~0_combout  & ((\HEX1[0]$latch~combout )))
+
+	.dataa(!\Mux10~1_combout ),
+	.datab(gnd),
+	.datac(!\HEX1[0]$latch~combout ),
+	.datad(!\Mux4~0_combout ),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX1[0]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX1[0]$latch .extended_lut = "off";
+defparam \HEX1[0]$latch .lut_mask = 64'hAA0FAA0FAA0FAA0F;
+defparam \HEX1[0]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N36
+cyclonev_lcell_comb \Mux11~0 (
+// Equation(s):
+// \Mux11~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) # (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]) ) ) # ( 
+// !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( (!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) # (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]) ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datad(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux11~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux11~0 .extended_lut = "off";
+defparam \Mux11~0 .lut_mask = 64'hFF0FFF0F0FFF0FFF;
+defparam \Mux11~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N27
+cyclonev_lcell_comb \HEX2[5]$latch (
+// Equation(s):
+// \HEX2[5]$latch~combout  = ( \HEX2[5]$latch~combout  & ( (\Mux4~0_combout ) # (\Mux11~0_combout ) ) ) # ( !\HEX2[5]$latch~combout  & ( (\Mux11~0_combout  & !\Mux4~0_combout ) ) )
+
+	.dataa(gnd),
+	.datab(!\Mux11~0_combout ),
+	.datac(!\Mux4~0_combout ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\HEX2[5]$latch~combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX2[5]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX2[5]$latch .extended_lut = "off";
+defparam \HEX2[5]$latch .lut_mask = 64'h303030303F3F3F3F;
+defparam \HEX2[5]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N18
+cyclonev_lcell_comb \Mux12~0 (
+// Equation(s):
+// \Mux12~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] ) # ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & 
+// \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) ) )
+
+	.dataa(gnd),
+	.datab(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datac(gnd),
+	.datad(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux12~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux12~0 .extended_lut = "off";
+defparam \Mux12~0 .lut_mask = 64'h00330033FFFFFFFF;
+defparam \Mux12~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N24
+cyclonev_lcell_comb \HEX2[4]$latch (
+// Equation(s):
+// \HEX2[4]$latch~combout  = ( \Mux12~0_combout  & ( (!\Mux4~0_combout ) # (\HEX2[4]$latch~combout ) ) ) # ( !\Mux12~0_combout  & ( (\Mux4~0_combout  & \HEX2[4]$latch~combout ) ) )
+
+	.dataa(gnd),
+	.datab(!\Mux4~0_combout ),
+	.datac(!\HEX2[4]$latch~combout ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Mux12~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX2[4]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX2[4]$latch .extended_lut = "off";
+defparam \HEX2[4]$latch .lut_mask = 64'h03030303CFCFCFCF;
+defparam \HEX2[4]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N42
+cyclonev_lcell_comb \Mux13~0 (
+// Equation(s):
+// \Mux13~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( (!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datad(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux13~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux13~0 .extended_lut = "off";
+defparam \Mux13~0 .lut_mask = 64'h00000000F000F000;
+defparam \Mux13~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N51
+cyclonev_lcell_comb \HEX2[0]$latch (
+// Equation(s):
+// \HEX2[0]$latch~combout  = ( \HEX2[0]$latch~combout  & ( (!\Mux13~0_combout ) # (\Mux4~0_combout ) ) ) # ( !\HEX2[0]$latch~combout  & ( (!\Mux13~0_combout  & !\Mux4~0_combout ) ) )
+
+	.dataa(!\Mux13~0_combout ),
+	.datab(gnd),
+	.datac(!\Mux4~0_combout ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\HEX2[0]$latch~combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX2[0]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX2[0]$latch .extended_lut = "off";
+defparam \HEX2[0]$latch .lut_mask = 64'hA0A0A0A0AFAFAFAF;
+defparam \HEX2[0]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N0
+cyclonev_lcell_comb \HEX3[5]$latch (
+// Equation(s):
+// \HEX3[5]$latch~combout  = ( \Mux4~0_combout  & ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] & ( \HEX3[5]$latch~combout  ) ) ) # ( \Mux4~0_combout  & ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] & ( 
+// \HEX3[5]$latch~combout  ) ) ) # ( !\Mux4~0_combout  & ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\HEX3[5]$latch~combout ),
+	.datad(gnd),
+	.datae(!\Mux4~0_combout ),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX3[5]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX3[5]$latch .extended_lut = "off";
+defparam \HEX3[5]$latch .lut_mask = 64'hFFFF0F0F00000F0F;
+defparam \HEX3[5]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N6
+cyclonev_lcell_comb \HEX3[4]$latch (
+// Equation(s):
+// \HEX3[4]$latch~combout  = ( \HEX3[4]$latch~combout  & ( (!\Mux2~0_combout ) # (\Mux4~0_combout ) ) ) # ( !\HEX3[4]$latch~combout  & ( (!\Mux2~0_combout  & !\Mux4~0_combout ) ) )
+
+	.dataa(!\Mux2~0_combout ),
+	.datab(!\Mux4~0_combout ),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\HEX3[4]$latch~combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX3[4]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX3[4]$latch .extended_lut = "off";
+defparam \HEX3[4]$latch .lut_mask = 64'h88888888BBBBBBBB;
+defparam \HEX3[4]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N30
+cyclonev_lcell_comb \Mux16~0 (
+// Equation(s):
+// \Mux16~0_combout  = ( !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux16~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux16~0 .extended_lut = "off";
+defparam \Mux16~0 .lut_mask = 64'h00FF00FF00000000;
+defparam \Mux16~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N33
+cyclonev_lcell_comb \HEX3[0]$latch (
+// Equation(s):
+// \HEX3[0]$latch~combout  = ( \Mux16~0_combout  & ( (\Mux4~0_combout  & \HEX3[0]$latch~combout ) ) ) # ( !\Mux16~0_combout  & ( (!\Mux4~0_combout ) # (\HEX3[0]$latch~combout ) ) )
+
+	.dataa(!\Mux4~0_combout ),
+	.datab(gnd),
+	.datac(!\HEX3[0]$latch~combout ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Mux16~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX3[0]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX3[0]$latch .extended_lut = "off";
+defparam \HEX3[0]$latch .lut_mask = 64'hAFAFAFAF05050505;
+defparam \HEX3[0]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N18
+cyclonev_lcell_comb \Mux17~0 (
+// Equation(s):
+// \Mux17~0_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( (\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) ) ) # ( 
+// !\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2] & ( (!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]) # (!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]) ) )
+
+	.dataa(gnd),
+	.datab(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datac(gnd),
+	.datad(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [2]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux17~0_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux17~0 .extended_lut = "off";
+defparam \Mux17~0 .lut_mask = 64'hFFCCFFCC33003300;
+defparam \Mux17~0 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N12
+cyclonev_lcell_comb \HEX4[5]$latch (
+// Equation(s):
+// \HEX4[5]$latch~combout  = ( \HEX4[5]$latch~combout  & ( (\Mux17~0_combout ) # (\Mux4~0_combout ) ) ) # ( !\HEX4[5]$latch~combout  & ( (!\Mux4~0_combout  & \Mux17~0_combout ) ) )
+
+	.dataa(!\Mux4~0_combout ),
+	.datab(gnd),
+	.datac(!\Mux17~0_combout ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\HEX4[5]$latch~combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX4[5]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX4[5]$latch .extended_lut = "off";
+defparam \HEX4[5]$latch .lut_mask = 64'h0A0A0A0A5F5F5F5F;
+defparam \HEX4[5]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y15_N15
+cyclonev_lcell_comb \HEX4[4]$latch (
+// Equation(s):
+// \HEX4[4]$latch~combout  = ( \Mux9~0_combout  & ( (\Mux4~0_combout  & \HEX4[4]$latch~combout ) ) ) # ( !\Mux9~0_combout  & ( (!\Mux4~0_combout ) # (\HEX4[4]$latch~combout ) ) )
+
+	.dataa(!\Mux4~0_combout ),
+	.datab(gnd),
+	.datac(!\HEX4[4]$latch~combout ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Mux9~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX4[4]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX4[4]$latch .extended_lut = "off";
+defparam \HEX4[4]$latch .lut_mask = 64'hAFAFAFAF05050505;
+defparam \HEX4[4]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N51
+cyclonev_lcell_comb \Mux12~1 (
+// Equation(s):
+// \Mux12~1_combout  = ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0] & ( \Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1] ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [1]),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Counter|LPM_COUNTER_component|auto_generated|counter_reg_bit [0]),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\Mux12~1_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \Mux12~1 .extended_lut = "off";
+defparam \Mux12~1 .lut_mask = 64'h000000000F0F0F0F;
+defparam \Mux12~1 .shared_arith = "off";
+// synopsys translate_on
+
+// Location: LABCELL_X88_Y14_N33
+cyclonev_lcell_comb \HEX4[0]$latch (
+// Equation(s):
+// \HEX4[0]$latch~combout  = ( \Mux4~0_combout  & ( \Mux12~1_combout  & ( \HEX4[0]$latch~combout  ) ) ) # ( \Mux4~0_combout  & ( !\Mux12~1_combout  & ( \HEX4[0]$latch~combout  ) ) ) # ( !\Mux4~0_combout  & ( !\Mux12~1_combout  ) )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(!\HEX4[0]$latch~combout ),
+	.datae(!\Mux4~0_combout ),
+	.dataf(!\Mux12~1_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX4[0]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX4[0]$latch .extended_lut = "off";
+defparam \HEX4[0]$latch .lut_mask = 64'hFFFF00FF000000FF;
+defparam \HEX4[0]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: MLABCELL_X87_Y15_N15
+cyclonev_lcell_comb \HEX5[4]$latch (
+// Equation(s):
+// \HEX5[4]$latch~combout  = ( \Mux12~0_combout  & ( (\Mux4~0_combout  & \HEX5[4]$latch~combout ) ) ) # ( !\Mux12~0_combout  & ( (!\Mux4~0_combout ) # (\HEX5[4]$latch~combout ) ) )
+
+	.dataa(gnd),
+	.datab(!\Mux4~0_combout ),
+	.datac(!\HEX5[4]$latch~combout ),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(!\Mux12~0_combout ),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\HEX5[4]$latch~combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \HEX5[4]$latch .extended_lut = "off";
+defparam \HEX5[4]$latch .lut_mask = 64'hCFCFCFCF03030303;
+defparam \HEX5[4]$latch .shared_arith = "off";
+// synopsys translate_on
+
+// Location: IOIBUF_X36_Y0_N1
+cyclonev_io_ibuf \KEY[0]~input (
+	.i(KEY[0]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\KEY[0]~input_o ));
+// synopsys translate_off
+defparam \KEY[0]~input .bus_hold = "false";
+defparam \KEY[0]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X36_Y0_N18
+cyclonev_io_ibuf \KEY[1]~input (
+	.i(KEY[1]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\KEY[1]~input_o ));
+// synopsys translate_off
+defparam \KEY[1]~input .bus_hold = "false";
+defparam \KEY[1]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X40_Y0_N1
+cyclonev_io_ibuf \KEY[2]~input (
+	.i(KEY[2]),
+	.ibar(gnd),
+	.dynamicterminationcontrol(gnd),
+	.o(\KEY[2]~input_o ));
+// synopsys translate_off
+defparam \KEY[2]~input .bus_hold = "false";
+defparam \KEY[2]~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LABCELL_X50_Y32_N3
+cyclonev_lcell_comb \~QUARTUS_CREATED_GND~I (
+// Equation(s):
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(gnd),
+	.datae(gnd),
+	.dataf(gnd),
+	.datag(gnd),
+	.cin(gnd),
+	.sharein(gnd),
+	.combout(\~QUARTUS_CREATED_GND~I_combout ),
+	.sumout(),
+	.cout(),
+	.shareout());
+// synopsys translate_off
+defparam \~QUARTUS_CREATED_GND~I .extended_lut = "off";
+defparam \~QUARTUS_CREATED_GND~I .lut_mask = 64'h0000000000000000;
+defparam \~QUARTUS_CREATED_GND~I .shared_arith = "off";
+// synopsys translate_on
+
+endmodule

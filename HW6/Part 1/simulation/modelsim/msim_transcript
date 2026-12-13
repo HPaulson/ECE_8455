@@ -1,0 +1,175 @@
+# vsim -gui -l msim_transcript work.HW6 
+# Start time: 12:43:04 on Oct 02,2026
+# Loading sv_std.std
+# Loading work.HW6
+# ** Error: (vsim-3037) C:/Users/Hunter/Documents/HW6/HW6.sv(7): Missing instance name in instantiation of 'ModKCounter'.
+#    Time: 0 ps  Iteration: 0  Instance: /HW6 File: C:/Users/Hunter/Documents/HW6/HW6.sv
+# Error loading design
+# End time: 12:43:05 on Oct 02,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# Compile of HW6.sv was successful.
+# Compile of ModKCounter.sv was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui -l msim_transcript work.HW6
+# vsim -gui -l msim_transcript work.HW6 
+# Start time: 12:44:18 on Oct 02,2026
+# Loading sv_std.std
+# Loading work.HW6
+# Loading work.ModKCounter
+add wave -position end  sim:/HW6/KEY
+add wave -position end  sim:/HW6/LEDR
+do run.do
+add wave -position end  sim:/HW6/LEDR[0]
+add wave -position end  sim:/HW6/LEDR[1]
+add wave -position end  sim:/HW6/LEDR[2]
+add wave -position end  sim:/HW6/LEDR[3]
+add wave -position end  sim:/HW6/LEDR[4]
+add wave -position end  sim:/HW6/LEDR[5]
+add wave -position end  sim:/HW6/LEDR[6]
+add wave -position end  sim:/HW6/LEDR[7]
+# Error Undo Start called while in Redo capture mode
+add wave -position end  sim:/HW6/KEY
+add wave -position end  sim:/HW6/LEDR
+add wave -position end  sim:/HW6/LEDR[0]
+add wave -position end  sim:/HW6/LEDR[1]
+add wave -position end  sim:/HW6/LEDR[2]
+add wave -position end  sim:/HW6/LEDR[3]
+add wave -position end  sim:/HW6/LEDR[4]
+add wave -position end  sim:/HW6/LEDR[5]
+add wave -position end  sim:/HW6/LEDR[6]
+add wave -position end  sim:/HW6/LEDR[7]
+add wave -position end  sim:/HW6/LEDR[8]
+add wave -position end  sim:/HW6/LEDR[9]
+add wave -position end  sim:/HW6/counter/clk
+add wave -position end  sim:/HW6/counter/count
+add wave -position end  sim:/HW6/counter/K
+add wave -position end  sim:/HW6/counter/reset
+add wave -position end  sim:/HW6/counter/rollover
+add wave -position end  sim:/HW6/KEY
+add wave -position end  sim:/HW6/LEDR[0]
+add wave -position end  sim:/HW6/LEDR[1]
+add wave -position end  sim:/HW6/LEDR[2]
+add wave -position end  sim:/HW6/LEDR[3]
+add wave -position end  sim:/HW6/LEDR[4]
+add wave -position end  sim:/HW6/LEDR[5]
+add wave -position end  sim:/HW6/LEDR[6]
+add wave -position end  sim:/HW6/LEDR[7]
+add wave -position end  sim:/HW6/KEY[0]
+add wave -position end  sim:/HW6/KEY[1]
+# Compile of HW6.sv was successful.
+# Compile of ModKCounter.sv was successful.
+# 2 compiles, 0 failed with no errors.
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW6/simulation/modelsim/wave.do
+vsim -gui -l msim_transcript work.HW6
+# End time: 12:51:54 on Oct 02,2026, Elapsed time: 0:07:36
+# Errors: 0, Warnings: 0
+# vsim -gui -l msim_transcript work.HW6 
+# Start time: 12:51:54 on Oct 02,2026
+# Loading sv_std.std
+# Loading work.HW6
+# Loading work.ModKCounter
+do wave.do
+do run.do
+add wave -position end  sim:/HW6/counter/count
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW6/simulation/modelsim/wave.do
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW6/simulation/modelsim/wave.do
+run run.do
+# Invalid time value: run.do
+run run.o
+# Invalid time value: run.o
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW6/simulation/modelsim/wave.do
+run run.do
+# Invalid time value: run.do
+run run.do
+# Invalid time value: run.do
+run run.do
+# Invalid time value: run.do
+run run.do
+# Invalid time value: run.do
+run run.do
+# Invalid time value: run.do
+run run.do
+# Invalid time value: run.do
+do run.o
+# Cannot open macro file: run.o
+do run.do
+do run.do
+do run.do
+do run.do
+do run.do
+do run.do
+do run.do
+do run.do
+do run.o
+# Cannot open macro file: run.o
+restart
+do wave.do
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+do run.do
+# Invalid time value: 1000nss
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+restart -f
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+add wave -position end  sim:/HW6/LEDR[9]
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW6/simulation/modelsim/wave.do
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of HW6.sv was successful.
+# Compile of ModKCounter.sv was successful.
+# 2 compiles, 0 failed with no errors.
+do run.do
+# Loading work.HW6
+# Loading work.ModKCounter
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW6/simulation/modelsim/wave.do
+fi
+# ambiguous command name "fi": file fileUCDBBrowserSave file_image fileevent find findExec findWidth findWindow findWindowFast find_HDL find_conn_hi find_conn_lo find_connections_impl find_signals findwidget
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of HW6.sv was successful.
+# Compile of ModKCounter.sv was successful.
+# 2 compiles, 0 failed with no errors.
+do run.do
+# Loading work.HW6
+# Loading work.ModKCounter
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of HW6.sv was successful.
+# Compile of ModKCounter.sv was successful.
+# 2 compiles, 0 failed with no errors.
+do run.do
+# Loading work.HW6
+# Loading work.ModKCounter
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# End time: 13:33:10 on Oct 02,2026, Elapsed time: 0:41:16
+# Errors: 12, Warnings: 0

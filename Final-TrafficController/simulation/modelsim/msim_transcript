@@ -1,0 +1,235 @@
+# Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+# do Main_run_msim_rtl_systemverilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/18.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Main/ip {C:/Users/Hunter/Documents/TrafficController/src/Main/ip/PLL.vo}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:34 on Dec 02,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Main/ip" C:/Users/Hunter/Documents/TrafficController/src/Main/ip/PLL.vo 
+# -- Compiling module PLL
+# 
+# Top level modules:
+# 	PLL
+# End time: 13:42:34 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlib PLL
+# ** Warning: (vlib-34) Library already exists at "PLL".
+# vmap PLL PLL
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap PLL PLL 
+# Modifying modelsim.ini
+# vlog -vlog01compat -work PLL +incdir+C:/Users/Hunter/Documents/TrafficController/src/Main/ip {C:/Users/Hunter/Documents/TrafficController/src/Main/ip/PLL.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:34 on Dec 02,2026
+# vlog -reportprogress 300 -vlog01compat -work PLL "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Main/ip" C:/Users/Hunter/Documents/TrafficController/src/Main/ip/PLL.v 
+# -- Compiling module PLL
+# 
+# Top level modules:
+# 	PLL
+# End time: 13:42:34 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work PLL +incdir+C:/Users/Hunter/Documents/TrafficController/src/Main/ip/PLL {C:/Users/Hunter/Documents/TrafficController/src/Main/ip/PLL/PLL_0002.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:34 on Dec 02,2026
+# vlog -reportprogress 300 -vlog01compat -work PLL "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Main/ip/PLL" C:/Users/Hunter/Documents/TrafficController/src/Main/ip/PLL/PLL_0002.v 
+# -- Compiling module PLL_0002
+# 
+# Top level modules:
+# 	PLL_0002
+# End time: 13:42:35 on Dec 02,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer/ip {C:/Users/Hunter/Documents/TrafficController/src/Renderer/ip/VGA_ROM_0.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:35 on Dec 02,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer/ip" C:/Users/Hunter/Documents/TrafficController/src/Renderer/ip/VGA_ROM_0.v 
+# -- Compiling module VGA_ROM_0
+# 
+# Top level modules:
+# 	VGA_ROM_0
+# End time: 13:42:35 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer {C:/Users/Hunter/Documents/TrafficController/src/Renderer/BackgroundImage.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:35 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer" C:/Users/Hunter/Documents/TrafficController/src/Renderer/BackgroundImage.sv 
+# -- Compiling module BackgroundImage
+# 
+# Top level modules:
+# 	BackgroundImage
+# End time: 13:42:35 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Types {C:/Users/Hunter/Documents/TrafficController/src/Types/types.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:35 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Types" C:/Users/Hunter/Documents/TrafficController/src/Types/types.sv 
+# -- Compiling package types
+# 
+# Top level modules:
+# 	--none--
+# End time: 13:42:35 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Simulator {C:/Users/Hunter/Documents/TrafficController/src/Simulator/Timer.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:35 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Simulator" C:/Users/Hunter/Documents/TrafficController/src/Simulator/Timer.sv 
+# -- Compiling module Timer
+# 
+# Top level modules:
+# 	Timer
+# End time: 13:42:35 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Generator {C:/Users/Hunter/Documents/TrafficController/src/Generator/TrafficGenerator.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:35 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Generator" C:/Users/Hunter/Documents/TrafficController/src/Generator/TrafficGenerator.sv 
+# -- Compiling package TrafficGenerator_sv_unit
+# -- Importing package types
+# -- Compiling module TrafficGenerator
+# 
+# Top level modules:
+# 	TrafficGenerator
+# End time: 13:42:35 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer {C:/Users/Hunter/Documents/TrafficController/src/Renderer/EntityOverlay.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:35 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer" C:/Users/Hunter/Documents/TrafficController/src/Renderer/EntityOverlay.sv 
+# -- Compiling package EntityOverlay_sv_unit
+# -- Importing package types
+# -- Compiling module EntityOverlay
+# 
+# Top level modules:
+# 	EntityOverlay
+# End time: 13:42:35 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer {C:/Users/Hunter/Documents/TrafficController/src/Renderer/SignalOverlay.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:35 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer" C:/Users/Hunter/Documents/TrafficController/src/Renderer/SignalOverlay.sv 
+# -- Compiling package SignalOverlay_sv_unit
+# -- Importing package types
+# -- Compiling module SignalOverlay
+# 
+# Top level modules:
+# 	SignalOverlay
+# End time: 13:42:36 on Dec 02,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Controller {C:/Users/Hunter/Documents/TrafficController/src/Controller/GreenMachine.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:36 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Controller" C:/Users/Hunter/Documents/TrafficController/src/Controller/GreenMachine.sv 
+# -- Compiling package GreenMachine_sv_unit
+# -- Importing package types
+# -- Compiling module GreenMachine
+# 
+# Top level modules:
+# 	GreenMachine
+# End time: 13:42:36 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Simulator {C:/Users/Hunter/Documents/TrafficController/src/Simulator/Simulator.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:36 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Simulator" C:/Users/Hunter/Documents/TrafficController/src/Simulator/Simulator.sv 
+# -- Compiling package Simulator_sv_unit
+# -- Importing package types
+# -- Compiling module Simulator
+# 
+# Top level modules:
+# 	Simulator
+# End time: 13:42:36 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer {C:/Users/Hunter/Documents/TrafficController/src/Renderer/Renderer.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:36 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Renderer" C:/Users/Hunter/Documents/TrafficController/src/Renderer/Renderer.sv 
+# -- Compiling package Renderer_sv_unit
+# -- Importing package types
+# -- Compiling module Renderer
+# 
+# Top level modules:
+# 	Renderer
+# End time: 13:42:36 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Controller {C:/Users/Hunter/Documents/TrafficController/src/Controller/Controller.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:36 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Controller" C:/Users/Hunter/Documents/TrafficController/src/Controller/Controller.sv 
+# -- Compiling package Controller_sv_unit
+# -- Importing package types
+# -- Compiling module Controller
+# 
+# Top level modules:
+# 	Controller
+# End time: 13:42:36 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/src/Main {C:/Users/Hunter/Documents/TrafficController/src/Main/Main.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:36 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/src/Main" C:/Users/Hunter/Documents/TrafficController/src/Main/Main.sv 
+# -- Compiling package Main_sv_unit
+# -- Importing package types
+# -- Compiling module Main
+# 
+# Top level modules:
+# 	Main
+# End time: 13:42:36 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -sv -work work +incdir+C:/Users/Hunter/Documents/TrafficController/tb {C:/Users/Hunter/Documents/TrafficController/tb/MainImageTB.sv}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 13:42:36 on Dec 02,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Hunter/Documents/TrafficController/tb" C:/Users/Hunter/Documents/TrafficController/tb/MainImageTB.sv 
+# -- Compiling package MainImageTB_sv_unit
+# -- Importing package types
+# -- Compiling module MainImageTB
+# 
+# Top level modules:
+# 	MainImageTB
+# End time: 13:42:36 on Dec 02,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -L PLL -voptargs="+acc"  MainImageTB
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -L PLL -voptargs=""+acc"" MainImageTB 
+# Start time: 13:42:37 on Dec 02,2026
+# Loading sv_std.std
+# Loading work.types
+# Loading work.MainImageTB_sv_unit
+# Loading work.MainImageTB
+# Loading work.Renderer_sv_unit
+# Loading work.Renderer
+# Loading work.BackgroundImage
+# Loading work.VGA_ROM_0
+# Loading altera_mf_ver.altsyncram
+# Loading work.EntityOverlay_sv_unit
+# Loading work.EntityOverlay
+# Loading work.SignalOverlay_sv_unit
+# Loading work.SignalOverlay
+# Loading altera_mf_ver.altsyncram_body
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# ** Warning: (vsim-3015) C:/Users/Hunter/Documents/TrafficController/src/Renderer/ip/VGA_ROM_0.v(10): [PCDPC] - Port size (1) does not match connection size (8) for port 'data_b'. The port definition is at: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v(47597).
+#    Time: 0 ps  Iteration: 0  Instance: /MainImageTB/VGA_Renderer/BackgroundImage/Background_ROM/altsyncram_component File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# Warning : Address pointed at port A is out of bound!
+# Time: 15353820000  Instance: MainImageTB.VGA_Renderer.BackgroundImage.Background_ROM.altsyncram_component.m_default.altsyncram_inst
+# Warning : Address pointed at port A is out of bound!
+# Time: 15353820000  Instance: MainImageTB.VGA_Renderer.BackgroundImage.Background_ROM.altsyncram_component.m_default.altsyncram_inst
+# ** Note: $stop    : C:/Users/Hunter/Documents/TrafficController/tb/MainImageTB.sv(47)
+#    Time: 16800180 ns  Iteration: 1  Instance: /MainImageTB
+# Break in Module MainImageTB at C:/Users/Hunter/Documents/TrafficController/tb/MainImageTB.sv line 47
+# End time: 13:44:11 on Dec 02,2026, Elapsed time: 0:01:34
+# Errors: 0, Warnings: 1

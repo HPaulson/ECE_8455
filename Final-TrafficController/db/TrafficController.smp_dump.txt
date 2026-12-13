@@ -1,0 +1,7 @@
+
+State Machine - |Main|Controller:Intersection_Controller|ending_emergency
+Name ending_emergency.EMERGENCY_W ending_emergency.EMERGENCY_S ending_emergency.EMERGENCY_E ending_emergency.EMERGENCY_N 
+ending_emergency.EMERGENCY_N 0 0 0 0 
+ending_emergency.EMERGENCY_E 0 0 1 1 
+ending_emergency.EMERGENCY_S 0 1 0 1 
+ending_emergency.EMERGENCY_W 1 0 0 1 

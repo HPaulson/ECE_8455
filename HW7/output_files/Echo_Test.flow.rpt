@@ -1,0 +1,136 @@
+Flow report for Echo_Test
+Tue Oct 13 22:38:19 2026
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Flow Summary
+  3. Flow Settings
+  4. Flow Non-Default Global Settings
+  5. Flow Elapsed Time
+  6. Flow OS Summary
+  7. Flow Log
+  8. Flow Messages
+  9. Flow Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------+
+; Flow Summary                                                                  ;
++---------------------------------+---------------------------------------------+
+; Flow Status                     ; Successful - Tue Oct 13 22:38:19 2026       ;
+; Quartus Prime Version           ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
+; Revision Name                   ; Echo_Test                                   ;
+; Top-level Entity Name           ; Echo_Test                                   ;
+; Family                          ; Cyclone V                                   ;
+; Device                          ; 5CSEMA5F31C6                                ;
+; Timing Models                   ; Final                                       ;
+; Logic utilization (in ALMs)     ; 394 / 32,070 ( 1 % )                        ;
+; Total registers                 ; 296                                         ;
+; Total pins                      ; 33 / 457 ( 7 % )                            ;
+; Total virtual pins              ; 0                                           ;
+; Total block memory bits         ; 3,145,728 / 4,065,280 ( 77 % )              ;
+; Total DSP Blocks                ; 0 / 87 ( 0 % )                              ;
+; Total HSSI RX PCSs              ; 0                                           ;
+; Total HSSI PMA RX Deserializers ; 0                                           ;
+; Total HSSI TX PCSs              ; 0                                           ;
+; Total HSSI PMA TX Serializers   ; 0                                           ;
+; Total PLLs                      ; 1 / 6 ( 17 % )                              ;
+; Total DLLs                      ; 0 / 4 ( 0 % )                               ;
++---------------------------------+---------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 10/13/2026 22:34:03 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; Echo_Test           ;
++-------------------+---------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                         ;
++-------------------------------------+----------------------------------------+---------------+--------------------------+----------------+
+; Assignment Name                     ; Value                                  ; Default Value ; Entity Name              ; Section Id     ;
++-------------------------------------+----------------------------------------+---------------+--------------------------+----------------+
+; COMPILER_SIGNATURE_ID               ; 244373048905340.179195604304624        ; --            ; --                       ; --             ;
+; EDA_OUTPUT_DATA_FORMAT              ; Vhdl                                   ; --            ; --                       ; eda_simulation ;
+; EDA_SIMULATION_TOOL                 ; ModelSim-Altera (VHDL)                 ; <None>        ; --                       ; --             ;
+; MAX_CORE_JUNCTION_TEMP              ; 85                                     ; --            ; --                       ; --             ;
+; MIN_CORE_JUNCTION_TEMP              ; 0                                      ; --            ; --                       ; --             ;
+; MISC_FILE                           ; AudioPLL.cmp                           ; --            ; --                       ; --             ;
+; MISC_FILE                           ; BlockMemory.cmp                        ; --            ; --                       ; --             ;
+; PARTITION_COLOR                     ; -- (Not supported for targeted family) ; --            ; DE10_Standard_golden_top ; Top            ;
+; PARTITION_COLOR                     ; -- (Not supported for targeted family) ; --            ; --                       ; Top            ;
+; PARTITION_FITTER_PRESERVATION_LEVEL ; -- (Not supported for targeted family) ; --            ; DE10_Standard_golden_top ; Top            ;
+; PARTITION_FITTER_PRESERVATION_LEVEL ; -- (Not supported for targeted family) ; --            ; --                       ; Top            ;
+; PARTITION_NETLIST_TYPE              ; -- (Not supported for targeted family) ; --            ; DE10_Standard_golden_top ; Top            ;
+; PARTITION_NETLIST_TYPE              ; -- (Not supported for targeted family) ; --            ; --                       ; Top            ;
+; PROJECT_OUTPUT_DIRECTORY            ; output_files                           ; --            ; --                       ; --             ;
+; SYNTHESIS_ONLY_QIP                  ; On                                     ; --            ; --                       ; --             ;
++-------------------------------------+----------------------------------------+---------------+--------------------------+----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Flow Elapsed Time                                                                                                        ;
++----------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Module Name          ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
++----------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Analysis & Synthesis ; 00:00:48     ; 1.0                     ; 13454 MB            ; 00:01:20                           ;
+; Fitter               ; 00:02:32     ; 1.2                     ; 15238 MB            ; 00:05:02                           ;
+; Assembler            ; 00:00:20     ; 1.0                     ; 13378 MB            ; 00:00:19                           ;
+; Timing Analyzer      ; 00:00:21     ; 2.2                     ; 13729 MB            ; 00:00:42                           ;
+; EDA Netlist Writer   ; 00:00:04     ; 1.0                     ; 13369 MB            ; 00:00:04                           ;
+; Total                ; 00:04:05     ; --                      ; --                  ; 00:07:27                           ;
++----------------------+--------------+-------------------------+---------------------+------------------------------------+
+
+
++------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                    ;
++----------------------+------------------+------------+------------+----------------+
+; Module Name          ; Machine Hostname ; OS Name    ; OS Version ; Processor type ;
++----------------------+------------------+------------+------------+----------------+
+; Analysis & Synthesis ; WIN-SRQ86LGOVIK  ; Windows 10 ; 10.0       ; x86_64         ;
+; Fitter               ; WIN-SRQ86LGOVIK  ; Windows 10 ; 10.0       ; x86_64         ;
+; Assembler            ; WIN-SRQ86LGOVIK  ; Windows 10 ; 10.0       ; x86_64         ;
+; Timing Analyzer      ; WIN-SRQ86LGOVIK  ; Windows 10 ; 10.0       ; x86_64         ;
+; EDA Netlist Writer   ; WIN-SRQ86LGOVIK  ; Windows 10 ; 10.0       ; x86_64         ;
++----------------------+------------------+------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_map --read_settings_files=on --write_settings_files=off Echo_Test -c Echo_Test
+quartus_fit --read_settings_files=off --write_settings_files=off Echo_Test -c Echo_Test
+quartus_asm --read_settings_files=off --write_settings_files=off Echo_Test -c Echo_Test
+quartus_sta Echo_Test -c Echo_Test
+quartus_eda --read_settings_files=off --write_settings_files=off Echo_Test -c Echo_Test
+
+
+

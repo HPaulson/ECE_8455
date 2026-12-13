@@ -1,0 +1,115 @@
+# Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+# do HW4_run_msim_rtl_vhdl.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/18.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vcom -93 -work work {C:/Users/Hunter/Documents/HW4/HW4.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 18:41:32 on Sep 18,2026
+# vcom -reportprogress 300 -93 -work work C:/Users/Hunter/Documents/HW4/HW4.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity HW4
+# -- Compiling architecture Logic of HW4
+# End time: 18:41:32 on Sep 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {C:/Users/Hunter/Documents/HW4/Counter26b.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 18:41:32 on Sep 18,2026
+# vcom -reportprogress 300 -93 -work work C:/Users/Hunter/Documents/HW4/Counter26b.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Counter26b
+# -- Compiling architecture SYN of counter26b
+# End time: 18:41:32 on Sep 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {C:/Users/Hunter/Documents/HW4/Counter3b.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 18:41:33 on Sep 18,2026
+# vcom -reportprogress 300 -93 -work work C:/Users/Hunter/Documents/HW4/Counter3b.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Counter3b
+# -- Compiling architecture SYN of counter3b
+# End time: 18:41:33 on Sep 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+vcom -reportprogress 300 -work work C:/Users/Hunter/Documents/HW4/HW4.vhd
+# Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 18:41:48 on Sep 18,2026
+# vcom -reportprogress 300 -work work C:/Users/Hunter/Documents/HW4/HW4.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity HW4
+# -- Compiling architecture Logic of HW4
+# End time: 18:41:48 on Sep 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -gui -l msim_transcript work.hw4
+# vsim -gui -l msim_transcript work.hw4 
+# Start time: 18:41:56 on Sep 18,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.hw4(logic)
+# Loading work.counter26b(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading lpm.lpm_components
+# Loading lpm.lpm_common_conversion(body)
+# Loading lpm.lpm_counter(lpm_syn)
+# Loading work.counter3b(syn)
+add wave -position insertpoint  \
+sim:/hw4/CLOCK_50 \
+sim:/hw4/HEX0 \
+sim:/hw4/HEX1 \
+sim:/hw4/HEX2 \
+sim:/hw4/HEX3 \
+sim:/hw4/HEX4 \
+sim:/hw4/HEX5 \
+sim:/hw4/KEY \
+sim:/hw4/clk_1Hz \
+sim:/hw4/clock_cycle_count \
+sim:/hw4/clock_cycle_reset \
+sim:/hw4/pause \
+sim:/hw4/state \
+sim:/hw4/state_reset
+add wave -position end  sim:/hw4/KEY(3)
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW4/simulation/modelsim/wave.do
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW4/simulation/modelsim/wave.do
+do run.dodo run.do
+# Cannot open macro file: run.dodo
+do run.o
+# Cannot open macro file: run.o
+do run.do
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /hw4
+do run.do
+do run.do
+clear
+# invalid command name "clear"
+restart -f
+
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /hw4
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW4/simulation/modelsim/wave.do
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW4/simulation/modelsim/wave.do
+# End time: 18:49:09 on Sep 18,2026, Elapsed time: 0:07:13
+# Errors: 3, Warnings: 2

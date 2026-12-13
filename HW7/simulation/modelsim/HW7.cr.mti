@@ -1,0 +1,133 @@
+C:/Users/Hunter/Documents/HW7/aram.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/aram.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package altera_mf_components
+-- Compiling entity aram
+-- Compiling architecture SYN of aram
+
+} {} {}} C:/Users/Hunter/Documents/HW7/Audio.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/Audio.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Audio
+-- Compiling architecture WM8731 of Audio
+-- Loading entity i2c
+-- Loading entity AudioPLL
+
+} {} {}} C:/Users/Hunter/Documents/HW7/Counter17b.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/Counter17b.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity Counter17b
+-- Compiling architecture SYN of counter17b
+
+} {} {}} C:/Users/Hunter/Documents/HW7/Wavetable.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/Wavetable.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Wavetable
+-- Compiling architecture modulo_64 of Wavetable
+
+} {} {}} C:/Users/Hunter/Documents/HW7/FIFO.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/FIFO.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FIFO
+-- Compiling architecture SYN of fifo
+
+} {} {}} C:/Users/Hunter/Documents/HW7/Echo_Test.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/Echo_Test.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Echo_Test
+-- Compiling architecture DE1_SoC of Echo_Test
+-- Loading entity Audio
+-- Loading entity circular_FIFO
+
+} {} {}} C:/Users/Hunter/Documents/HW7/circular_FIFO.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/circular_FIFO.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity circular_FIFO
+-- Compiling architecture Logic of circular_FIFO
+-- Loading package altera_mf_components
+-- Loading entity BlockMemory
+
+} {} {}} C:/Users/Hunter/Documents/HW7/AudioPLL.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/AudioPLL.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity AudioPLL
+-- Compiling architecture rtl of AudioPLL
+
+} {} {}} C:/Users/Hunter/Documents/HW7/Audio_Gen.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/Audio_Gen.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Audio_Gen
+-- Compiling architecture DE1_SoC of Audio_Gen
+-- Loading entity Wavetable
+-- Loading entity random_LFSR
+-- Loading entity random_LCG
+-- Loading entity Audio
+
+} {} {}} C:/Users/Hunter/Documents/HW7/BlockMemory.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/BlockMemory.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package altera_mf_components
+-- Compiling entity BlockMemory
+-- Compiling architecture SYN of blockmemory
+
+} {} {}} C:/Users/Hunter/Documents/HW7/Counter3b.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/Counter3b.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity Counter3b
+-- Compiling architecture SYN of counter3b
+
+} {} {}} C:/Users/Hunter/Documents/HW7/i2c.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/i2c.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity i2c
+-- Compiling architecture initialization of I2C
+
+} {} {}} C:/Users/Hunter/Documents/HW7/random_LCG.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/random_LCG.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity random_LCG
+-- Compiling architecture LCG of random_LCG
+
+} {} {}} C:/Users/Hunter/Documents/HW7/random_LFSR.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/Hunter/Documents/HW7/random_LFSR.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity random_LFSR
+-- Compiling architecture LFSR of random_LFSR
+
+} {} {}}

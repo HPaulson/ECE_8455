@@ -1,0 +1,213 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : -6.776
+TNS   : -105.598
+
+Type  : Slow 1100mV 85C Model Setup 'KEY[3]'
+Slack : -4.791
+TNS   : -10.834
+
+Type  : Slow 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -1.344
+TNS   : -28.312
+
+Type  : Slow 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.375
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : 0.649
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'KEY[3]'
+Slack : 0.948
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Recovery 'KEY[3]'
+Slack : -8.254
+TNS   : -24.752
+
+Type  : Slow 1100mV 85C Model Recovery 'CLOCK_50'
+Slack : -2.056
+TNS   : -48.683
+
+Type  : Slow 1100mV 85C Model Removal 'KEY[3]'
+Slack : 0.983
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Removal 'CLOCK_50'
+Slack : 1.242
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'KEY[3]'
+Slack : -0.695
+TNS   : -3.670
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.394
+TNS   : -16.923
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : 0.260
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : -6.433
+TNS   : -99.359
+
+Type  : Slow 1100mV 0C Model Setup 'KEY[3]'
+Slack : -4.768
+TNS   : -10.864
+
+Type  : Slow 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -1.449
+TNS   : -30.340
+
+Type  : Slow 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.370
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : 0.460
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'KEY[3]'
+Slack : 0.869
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Recovery 'KEY[3]'
+Slack : -7.771
+TNS   : -23.304
+
+Type  : Slow 1100mV 0C Model Recovery 'CLOCK_50'
+Slack : -2.023
+TNS   : -48.091
+
+Type  : Slow 1100mV 0C Model Removal 'KEY[3]'
+Slack : 0.931
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Removal 'CLOCK_50'
+Slack : 1.177
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'KEY[3]'
+Slack : -0.768
+TNS   : -4.346
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.394
+TNS   : -15.522
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : 0.264
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'KEY[3]'
+Slack : -3.667
+TNS   : -7.571
+
+Type  : Fast 1100mV 85C Model Setup 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : -3.449
+TNS   : -53.508
+
+Type  : Fast 1100mV 85C Model Setup 'CLOCK_50'
+Slack : -0.356
+TNS   : -4.838
+
+Type  : Fast 1100mV 85C Model Hold 'CLOCK_50'
+Slack : 0.203
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : 0.438
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'KEY[3]'
+Slack : 0.456
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Recovery 'KEY[3]'
+Slack : -5.654
+TNS   : -16.959
+
+Type  : Fast 1100mV 85C Model Recovery 'CLOCK_50'
+Slack : -0.750
+TNS   : -16.319
+
+Type  : Fast 1100mV 85C Model Removal 'CLOCK_50'
+Slack : 0.680
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Removal 'KEY[3]'
+Slack : 0.995
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'KEY[3]'
+Slack : -0.848
+TNS   : -5.162
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.391
+TNS   : -11.730
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : 0.303
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'KEY[3]'
+Slack : -3.185
+TNS   : -6.579
+
+Type  : Fast 1100mV 0C Model Setup 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : -3.030
+TNS   : -46.719
+
+Type  : Fast 1100mV 0C Model Setup 'CLOCK_50'
+Slack : -0.308
+TNS   : -4.259
+
+Type  : Fast 1100mV 0C Model Hold 'CLOCK_50'
+Slack : 0.188
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : 0.343
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'KEY[3]'
+Slack : 0.429
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Recovery 'KEY[3]'
+Slack : -4.806
+TNS   : -14.417
+
+Type  : Fast 1100mV 0C Model Recovery 'CLOCK_50'
+Slack : -0.614
+TNS   : -12.967
+
+Type  : Fast 1100mV 0C Model Removal 'CLOCK_50'
+Slack : 0.610
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Removal 'KEY[3]'
+Slack : 0.823
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'KEY[3]'
+Slack : -0.895
+TNS   : -5.628
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'CLOCK_50'
+Slack : -0.430
+TNS   : -14.037
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'Counter3b:Counter|lpm_counter:LPM_COUNTER_component|cntr_tvh:auto_generated|counter_reg_bit[1]'
+Slack : 0.330
+TNS   : 0.000
+
+------------------------------------------------------------

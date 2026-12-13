@@ -1,0 +1,8 @@
+
+State Machine - |HW5|state
+Name state.DASH3 state.DASH2 state.DASH1 state.DOT state.IDLE 
+state.IDLE 0 0 0 0 0 
+state.DOT 0 0 0 1 1 
+state.DASH1 0 0 1 0 1 
+state.DASH2 0 1 0 0 1 
+state.DASH3 1 0 0 0 1 

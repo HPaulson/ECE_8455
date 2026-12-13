@@ -1,0 +1,4 @@
+# Compile of HW6.sv was successful.
+# Compile of ModKCounter.sv was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui -l msim_transcript work.HW6

@@ -1,0 +1,15 @@
+C:/Users/Hunter/Documents/HW6/ModKCounter.sv {1 {vlog -work work -sv -stats=none C:/Users/Hunter/Documents/HW6/ModKCounter.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ModKCounter
+
+Top level modules:
+	ModKCounter
+
+} {} {}} C:/Users/Hunter/Documents/HW6/HW6.sv {1 {vlog -work work -sv -stats=none C:/Users/Hunter/Documents/HW6/HW6.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module HW6
+
+Top level modules:
+	HW6
+
+} {} {}}

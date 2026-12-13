@@ -1,0 +1,286 @@
+# vsim -gui -l msim_transcript work.echo_test 
+# Start time: 22:40:18 on Oct 13,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.echo_test(de1_soc)
+# Loading work.audio(wm8731)
+# Loading work.i2c(initialization)
+# Loading work.audiopll(rtl)
+# ** Warning: (vsim-3473) Component instance "audiopll_inst : AudioPLL_0002" is not bound.
+#    Time: 0 ps  Iteration: 0  Instance: /echo_test/Audio_interface/Audio_PLL File: C:/Users/Hunter/Documents/HW7/AudioPLL.vhd
+# Loading altera_mf.altera_mf_components
+# Loading work.circular_fifo(logic)
+# Loading work.blockmemory(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading altera_mf.altera_common_conversion(body)
+# Loading altera_mf.altera_device_families(body)
+# Loading altera_mf.altsyncram(translated)
+# ** Warning: (vsim-8684) No drivers exist on out port /echo_test/Audio_interface/Audio_PLL/outclk_0, and its initial value is not used.
+# Therefore, simulation behavior may occur that is not in compliance with
+# the VHDL standard as the initial values come from the base signal /echo_test/Audio_interface/AUD_XCK.
+# ** Warning: (vsim-8683) Uninitialized out port /echo_test/Audio_interface/AUD_XCK has no driver.
+# This port will contribute value (U) to the signal network.
+add wave -divider Control
+add wave -radix binary /circular_FIFO/clk
+# (vish-4014) No objects found matching '/circular_FIFO/clk'.
+add wave -radix binary /circular_FIFO/reset
+# (vish-4014) No objects found matching '/circular_FIFO/reset'.
+add wave -radix binary /circular_FIFO/wr
+# (vish-4014) No objects found matching '/circular_FIFO/wr'.
+add wave -radix binary /circular_FIFO/rd
+# (vish-4014) No objects found matching '/circular_FIFO/rd'.
+
+add wave -divider Data
+add wave -radix hexadecimal /circular_FIFO/data_in
+# (vish-4014) No objects found matching '/circular_FIFO/data_in'.
+add wave -radix hexadecimal /circular_FIFO/data_out
+# (vish-4014) No objects found matching '/circular_FIFO/data_out'.
+
+add wave -divider Status
+add wave -radix binary /circular_FIFO/full
+# (vish-4014) No objects found matching '/circular_FIFO/full'.
+add wave -radix binary /circular_FIFO/empty
+# (vish-4014) No objects found matching '/circular_FIFO/empty'.
+
+add wave -divider Pointers
+add wave -radix unsigned /circular_FIFO/wr_ptr
+# (vish-4014) No objects found matching '/circular_FIFO/wr_ptr'.
+add wave -radix unsigned /circular_FIFO/rd_ptr
+# (vish-4014) No objects found matching '/circular_FIFO/rd_ptr'.
+vsim -gDEPTH=8 work.circular_FIFO
+# End time: 22:43:20 on Oct 13,2026, Elapsed time: 0:03:02
+# Errors: 10, Warnings: 3
+# vsim work.circular_FIFO -gDEPTH=8 
+# Start time: 22:43:20 on Oct 13,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading altera_mf.altera_mf_components
+# Loading work.circular_fifo(logic)
+# Loading work.blockmemory(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading altera_mf.altera_common_conversion(body)
+# Loading altera_mf.altera_device_families(body)
+# Loading altera_mf.altsyncram(translated)
+add wave clk reset wr rd
+add wave -radix hex data_in data_out
+add wave full empty
+add wave -radix unsigned wr_ptr rd_ptr
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/Hunter/Documents/HW7/simulation/modelsim/wave.do
+do run.do
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 2  Instance: /circular_fifo
+wave zoom range 0ns 300ns
+# {0 ps} {300 ns}
+wave zoom range 350ns 600ns
+# {350 ns} {600 ns}
+wave zoom range 600ns 900ns
+# {600 ns} {900 ns}
+vsim work.circular_FIFO
+# End time: 22:50:32 on Oct 13,2026, Elapsed time: 0:07:12
+# Errors: 0, Warnings: 5
+# vsim work.circular_FIFO 
+# Start time: 22:50:32 on Oct 13,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading altera_mf.altera_mf_components
+# Loading work.circular_fifo(logic)
+# Loading work.blockmemory(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading altera_mf.altera_common_conversion(body)
+# Loading altera_mf.altera_device_families(body)
+# Loading altera_mf.altsyncram(translated)
+do run.do
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 2  Instance: /circular_fifo
+vsim work.circular_FIFO
+# End time: 22:51:28 on Oct 13,2026, Elapsed time: 0:00:56
+# Errors: 0, Warnings: 5
+# vsim work.circular_FIFO 
+# Start time: 22:51:28 on Oct 13,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading altera_mf.altera_mf_components
+# Loading work.circular_fifo(logic)
+# Loading work.blockmemory(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading altera_mf.altera_common_conversion(body)
+# Loading altera_mf.altera_device_families(body)
+# Loading altera_mf.altsyncram(translated)
+vsim work.echo_test
+# End time: 22:51:49 on Oct 13,2026, Elapsed time: 0:00:21
+# Errors: 0, Warnings: 0
+# vsim work.echo_test 
+# Start time: 22:51:49 on Oct 13,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.echo_test(de1_soc)
+# Loading work.audio(wm8731)
+# Loading work.i2c(initialization)
+# Loading work.audiopll(rtl)
+# ** Warning: (vsim-3473) Component instance "audiopll_inst : AudioPLL_0002" is not bound.
+#    Time: 0 ps  Iteration: 0  Instance: /echo_test/Audio_interface/Audio_PLL File: C:/Users/Hunter/Documents/HW7/AudioPLL.vhd
+# Loading altera_mf.altera_mf_components
+# Loading work.circular_fifo(logic)
+# Loading work.blockmemory(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading altera_mf.altera_common_conversion(body)
+# Loading altera_mf.altera_device_families(body)
+# Loading altera_mf.altsyncram(translated)
+# ** Warning: (vsim-8684) No drivers exist on out port /echo_test/Audio_interface/Audio_PLL/outclk_0, and its initial value is not used.
+# Therefore, simulation behavior may occur that is not in compliance with
+# the VHDL standard as the initial values come from the base signal /echo_test/Audio_interface/AUD_XCK.
+# ** Warning: (vsim-8683) Uninitialized out port /echo_test/Audio_interface/AUD_XCK has no driver.
+# This port will contribute value (U) to the signal network.
+add wave clk reset wr rd
+# (vish-4014) No objects found matching 'clk'.
+# (vish-4014) No objects found matching 'wr'.
+# (vish-4014) No objects found matching 'rd'.
+add wave -radix hex data_in data_out
+# (vish-4014) No objects found matching 'data_in'.
+# (vish-4014) No objects found matching 'data_out'.
+add wave full empty
+# (vish-4014) No objects found matching 'full'.
+# (vish-4014) No objects found matching 'empty'.
+add wave -radix unsigned wr_ptr rd_ptr
+# (vish-4014) No objects found matching 'wr_ptr'.
+# (vish-4014) No objects found matching 'rd_ptr'.
+vsim work.circular_FIFO
+# End time: 22:54:33 on Oct 13,2026, Elapsed time: 0:02:44
+# Errors: 4, Warnings: 3
+# vsim work.circular_FIFO 
+# Start time: 22:54:33 on Oct 13,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading altera_mf.altera_mf_components
+# Loading work.circular_fifo(logic)
+# Loading work.blockmemory(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading altera_mf.altera_common_conversion(body)
+# Loading altera_mf.altera_device_families(body)
+# Loading altera_mf.altsyncram(translated)
+do run.do
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 2  Instance: /circular_fifo
+vsim -L altera_mf 
+# No design specified
+vsim -L altera_m
+# No design specified
+vsim -L altera_mf work.circular_fifo
+# End time: 22:58:22 on Oct 13,2026, Elapsed time: 0:03:49
+# Errors: 0, Warnings: 5
+# vsim -L altera_mf work.circular_fifo 
+# Start time: 22:58:22 on Oct 13,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading altera_mf.altera_mf_components
+# Loading work.circular_fifo(logic)
+# Loading work.blockmemory(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading altera_mf.altera_common_conversion(body)
+# Loading altera_mf.altera_device_families(body)
+# Loading altera_mf.altsyncram(translated)
+do run.do
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 2  Instance: /circular_fifo
+examine -radix unsigned /circular_fifo/DEPTH
+# 98304
+do run.do
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 2  Instance: /circular_fifo
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 2  Instance: /circular_fifo
+do run.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 0  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 1  Instance: /circular_fifo
+# ** Warning: NUMERIC_STD."=": metavalue detected, returning FALSE
+#    Time: 0 ps  Iteration: 2  Instance: /circular_fifo
+fwave zoom range 1965us 1968us
+# invalid command name "fwave"
+wave zoom range 1965us 1968us
+# {1965 us} {1968 us}
+wave zoom range 1965us 1968us
+# {1965 us} {1968 us}
+# End time: 23:05:26 on Oct 13,2026, Elapsed time: 0:07:04
+# Errors: 1, Warnings: 20
