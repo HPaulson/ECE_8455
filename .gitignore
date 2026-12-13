@@ -1,39 +1,31 @@
-Lectures
+# Operating system and editor files
 .DS_Store
+Thumbs.db
+~$*
+*.swp
+*.swo
 
-db/
-incremental_db/
-greybox_tmp/
-qdb/
-tmp-clearbox/
-.qsys_edit/
-
-**/output_files/*
-!**/output_files/*.sof
-
-**/simulation/modelsim/*
-!**/simulation/modelsim/*.do
-
-*.rpt
+# Quartus build databases and generated output
+**/db/
+**/incremental_db/
+**/output_files/
+**/greybox_tmp/
+**/.qsys_edit/
 *.qws
-*.qmsg
-*.bak
-*.bak[0-9]
-*.sft
-*.xrf
-*.vo
-*.sdo
-*.pof
+*_nativelink_simulation.rpt
 c5_pin_model_dump.txt
-cr_ie_info.json
 
-rtl_work/
-work/
+# Simulator libraries, logs, and waveforms
+**/simulation/
+**/work/
 transcript
-msim_transcript
 vsim.wlf
-modelsim.ini
-*.mpf
-*.mti
+*.wlf
 
-*.sopcinfo
+# Temporary and backup files
+*.bak
+*.bak[0-9]*
+*.tmp
+
+# Original demo recording is too large for a regular GitHub repository
+Final-TrafficController/REPORTS/demo.MOV

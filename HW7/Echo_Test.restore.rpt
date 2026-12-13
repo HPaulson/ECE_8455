@@ -1,0 +1,98 @@
+Restore Archived Project report for Echo_Test
+Sat Oct 15 15:48:45 2022
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Restore Archived Project Summary
+  3. Restore Archived Project Messages
+  4. Files Restored
+  5. Files Not Restored
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------+
+; Restore Archived Project Summary                                        ;
++---------------------------------+---------------------------------------+
+; Restore Archived Project Status ; Successful - Sat Oct 15 15:48:45 2022 ;
+; Revision Name                   ; Echo_Test                             ;
+; Top-level Entity Name           ; Echo_Test                             ;
+; Family                          ; Cyclone V                             ;
++---------------------------------+---------------------------------------+
+
+
++-----------------------------------+
+; Restore Archived Project Messages ;
++-----------------------------------+
+Info: Successfully restored 'C:/Users/Maggie/OneDrive - Villanova University/Courses/ECE8455/Books/Modern Digital Designs with EDA, VHDL and FPGA/VHDL_Examples_DE1_SoC/CH8_DE1_SoC.qar' into the 'C:/Users/Maggie/OneDrive - Villanova University/Courses/ECE8455/Books/Modern Digital Designs with EDA, VHDL and FPGA/VHDL_Examples_DE1_SoC/CH8_DE1_SoC_restored/' directory
+Info: Generated report 'Echo_Test.restore.rpt'
+Info (23030): Evaluation of Tcl script c:/intelfpga_lite/18.1/quartus/common/tcl/apps/qpm/qar.tcl was successful
+Info: Quartus Prime Shell was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4823 megabytes
+    Info: Processing ended: Sat Oct 15 15:48:45 2022
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+
++------------------------------------------------------+
+; Files Restored                                       ;
++------------------------------------------------------+
+; File Name                                            ;
++------------------------------------------------------+
+; Aram.qip                                             ;
+; Audio.vhd                                            ;
+; AudioPLL.cmp                                         ;
+; AudioPLL.qip                                         ;
+; AudioPLL.vhd                                         ;
+; AudioPLL/AudioPLL_0002.qip                           ;
+; AudioPLL/AudioPLL_0002.v                             ;
+; Audio_Gen.vhd                                        ;
+; Echo_Test.qpf                                        ;
+; Echo_Test.qsf                                        ;
+; Echo_Test.vhd                                        ;
+; Echo_Test_assignment_defaults.qdf                    ;
+; FIR128_constraints.tcl                               ;
+; FIR128_msim.tcl                                      ;
+; FIR128_nativelink.tcl                                ;
+; Wavetable.vhd                                        ;
+; aram.vhd                                             ;
+; assignment_defaults.qdf                              ;
+; db/Echo_Test.db_info                                 ;
+; i2c.vhd                                              ;
+; incremental_db/compiled_partitions/Echo_Test.db_info ;
+; random_LCG.vhd                                       ;
+; random_LFSR.vhd                                      ;
++------------------------------------------------------+
+
+
++----------------------+
+; Files Not Restored   ;
++----------------------+
+; File Name            ;
++----------------------+
+; db/Echo_Test.cmp.hdb ;
++----------------------+
+
+

@@ -1,0 +1,23 @@
+Quartus IP Catalog settings for VGA_ROM_0
+
+IP: ROM: 1-PORT
+Device family: Cyclone V
+Operation mode: ROM
+Memory initialization file: intersection_640x480_rgb332.mif
+Data width: 8 bits
+Number of words: 307200
+Address width: 19 bits
+Address port: enabled
+Clock port: enabled
+Output port: registered on clock
+Byte enable: disabled
+Write enable: disabled
+Runtime modification: disabled
+RAM block type: Auto (M10K)
+
+Data format:
+  RGB332 = R[7:5], G[4:2], B[1:0]
+
+Expected background memory size:
+  307200 words x 8 bits = 2,457,600 bits
+  This is below the DE1-SoC Cyclone V block-memory capacity.
